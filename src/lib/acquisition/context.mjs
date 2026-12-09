@@ -45,8 +45,13 @@ function referringSource(referrer) {
 
 export function acquisitionTouch({ search = '', pathname = '', referrer = '', consent }) {
   if (consent?.analytics !== true) return null;
+  return visitSource({ search, pathname, referrer, includeClickId: consent.ads === true });
+}
+
+// The source of one visit, from validated campaign labels or the referring domain only.
+export function visitSource({ search = '', pathname = '', referrer = '', includeClickId = false }) {
   const params = new URLSearchParams(search);
-  const fields = consent.ads === true ? [...UTM_FIELDS, CLICK_ID_FIELD] : UTM_FIELDS;
+  const fields = includeClickId ? [...UTM_FIELDS, CLICK_ID_FIELD] : UTM_FIELDS;
   const tagged = {};
   for (const field of fields) {
     const value = params.get(field)?.trim();
@@ -60,6 +65,10 @@ export function acquisitionTouch({ search = '', pathname = '', referrer = '', co
   if (!touch) return null;
   const path = entryPath(pathname);
   return path ? { ...touch, entry_path: path } : touch;
+}
+
+export function publicPath(pathname) {
+  return entryPath(pathname);
 }
 
 export function panelAcquisitionContext(stored) {

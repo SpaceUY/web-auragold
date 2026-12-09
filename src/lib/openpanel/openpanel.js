@@ -5,8 +5,8 @@
 // Bundle with @openpanel/web@1.4.1. Instantiate once in the browser.
 import { isSafeValue, UTM_FIELDS, CLICK_ID_FIELD } from '../acquisition/context.mjs';
 import { REFERRAL_CODE } from '../cochinitos/destination.mjs';
-const API_URL = 'https://openpanel-api.1930.dev';
-const HOSTS = new Set(['auragold.io', 'www.auragold.io', 'app.auragold.io']);
+export const API_URL = 'https://openpanel-api.1930.dev';
+export const HOSTS = new Set(['auragold.io', 'www.auragold.io', 'app.auragold.io']);
 const REPLAY_PATHS = new Set(['/', '/invertir-en-oro-mexico', '/cochinitos', '/cochinitos/bases']);
 const REPLAY_QUERY_FIELDS = new Set([...UTM_FIELDS, CLICK_ID_FIELD]);
 // Google Ads adds these to auto-tagged clicks. Replay drops the query anyway.
