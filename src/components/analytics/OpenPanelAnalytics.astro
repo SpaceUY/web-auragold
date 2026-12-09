@@ -2,7 +2,7 @@
 // WEB-012A: conecta el módulo de OpenPanel del PDF (src/lib/openpanel, Anexo B)
 // con el banner de cookies y con la campaña guardada por WEB-002. El SDK se
 // importa recién cuando el visitante acepta analítica; sin banner no hace nada.
-// Aparte, cuenta cada visita sin cookies y sin consentimiento (visit-count.js).
+// Mide a todos los visitantes, sin cookies. Solo el replay depende del consentimiento.
 // La grabación de sesiones está encendida (WEB-012C) para quien acepta grabación
 // en el banner, en las páginas que permite src/lib/openpanel/openpanel.js.
 // Detalle: docs/web-012a-openpanel.md
@@ -10,7 +10,6 @@
 
 <script>
   import { attachAuraAnalytics } from "../../lib/openpanel/bootstrap.js";
-  import { sendVisitCount } from "../../lib/openpanel/visit-count.js";
   import { panelAcquisitionContext } from "../../lib/acquisition/context.mjs";
 
   interface ConsentChoice {
@@ -69,15 +68,6 @@
       },
       { once: true },
     );
-  }
-
-  try {
-    sendVisitCount({
-      clientId: import.meta.env.PUBLIC_OPENPANEL_CLIENT_ID ?? "",
-      enabled: import.meta.env.PROD,
-    });
-  } catch {
-    // El conteo nunca puede frenar la página.
   }
 
   try {

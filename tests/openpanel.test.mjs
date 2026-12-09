@@ -26,14 +26,19 @@ function fakeSdk() {
       this.options = options;
       this.queue = [];
       this.sent = [];
+      this.global = {};
       instances.push(this);
+      if (options.trackScreenViews) this.screenView("/");
+    }
+    setGlobalProperties(properties) {
+      this.global = { ...this.global, ...properties };
     }
     send(request) {
       this.queue.push(request);
       if (this.options.filter(request)) this.sent.push(request);
     }
     screenView(path, properties) {
-      this.send({ type: "track", payload: { name: "screen_view", properties: { ...properties, __path: path } } });
+      this.send({ type: "track", payload: { name: "screen_view", properties: { ...properties, __path: path, __referrer: "https://www.google.com/" } } });
     }
     track(name, properties) {
       this.send({ type: "track", payload: { name, properties } });
@@ -47,47 +52,46 @@ function setup({ browser = fakeBrowser(), sdk = fakeSdk(), enabled = true, clien
   return { analytics, sdk, browser };
 }
 
-test("rechazo: sin consentimiento de analítica no se carga el SDK", async () => {
+test("todos los visitantes: sin consentimiento de analítica igual se carga el SDK, una sola vez", async () => {
   const { analytics, sdk } = setup();
   await analytics.setConsent({ analytics: false, replay: false });
-  assert.equal(sdk.instances.length, 0);
-});
-
-test("permiso: con analítica se carga una vez y manda una vista de página", async () => {
-  const { analytics, sdk } = setup();
-  await analytics.setConsent({ analytics: true, replay: false });
-  await analytics.setConsent({ analytics: true, replay: false });
+  await analytics.setConsent({ analytics: false, replay: false });
   assert.equal(sdk.instances.length, 1);
   const [op] = sdk.instances;
   assert.equal(op.options.apiUrl, "https://openpanel-api.1930.dev");
   assert.equal(op.options.clientId, CLIENT_ID);
-  assert.equal(op.options.sessionReplay.enabled, false, "replayReady=false: sin grabación");
+  assert.equal(op.options.sessionReplay.enabled, false, "sin consentimiento de grabación");
+});
+
+test("recolección completa: vistas, links externos y atributos, con el referente completo", async () => {
+  const { analytics, sdk } = setup();
+  await analytics.setConsent({ analytics: false, replay: false });
+  const [op] = sdk.instances;
+  assert.equal(op.options.trackScreenViews, true);
+  assert.equal(op.options.trackOutgoingLinks, true);
+  assert.equal(op.options.trackAttributes, true);
+  assert.equal(op.options.trackHashChanges, true);
   assert.equal(op.sent.length, 1);
   assert.equal(op.sent[0].payload.name, "screen_view");
+  assert.equal(op.sent[0].payload.properties.__referrer, "https://www.google.com/", "el referente no se borra");
 });
 
-test("revocación durante la carga: si se revoca antes de que termine el import, no se activa", async () => {
-  let release;
-  const sdk = fakeSdk();
-  const slowSdk = { instances: sdk.instances, loadSdk: () => new Promise((resolve) => { release = () => resolve(sdk.loadSdk()); }) };
-  const { analytics } = setup({ sdk: slowSdk });
-  const loading = analytics.setConsent({ analytics: true, replay: false });
+test("contexto: la campaña de WEB-002 va como propiedad global", async () => {
+  const { analytics, sdk } = setup({ getContext: () => ({ environment: "production", utm_source: "google", nested: { a: 1 } }) });
   await analytics.setConsent({ analytics: false, replay: false });
-  release();
-  await loading;
-  assert.equal(sdk.instances.length, 0);
-});
-
-test("revocación después de cargar: vacía la cola, deja de enviar y recarga la página", async () => {
-  const { analytics, sdk, browser } = setup();
-  await analytics.setConsent({ analytics: true, replay: false });
   const [op] = sdk.instances;
+  assert.deepEqual(op.global, { environment: "production", utm_source: "google" });
+});
+
+test("eventos: se manda cualquier evento con sus propiedades escalares", async () => {
+  const { analytics, sdk } = setup({ getContext: () => ({ environment: "production" }) });
   await analytics.setConsent({ analytics: false, replay: false });
-  assert.equal(op.queue.length, 0);
-  assert.equal(browser.location.reloads, 1);
-  const before = op.sent.length;
-  analytics.track("click_download", { cta_id: "download-header" });
-  assert.equal(op.sent.length, before, "después de revocar no se envía nada");
+  const [op] = sdk.instances;
+  analytics.track("click_download", { cta_id: "download-header", ok: true, count: 2, nested: { a: 1 }, long: "x".repeat(501), lines: "a\nb" });
+  analytics.track("evento_nuevo", { cta_id: "x" });
+  const click = op.sent.find((request) => request.payload.name === "click_download").payload.properties;
+  assert.deepEqual(click, { environment: "production", cta_id: "download-header", ok: true, count: 2 });
+  assert.equal(op.sent.some((request) => request.payload.name === "evento_nuevo"), true);
 });
 
 test("caída de la API: si el import falla, no rompe y queda inactivo", async () => {
@@ -97,25 +101,19 @@ test("caída de la API: si el import falla, no rompe y queda inactivo", async ()
   assert.equal(analytics.track("click_download", { cta_id: "x" }), undefined);
 });
 
-test("eventos y campos: solo se mandan los permitidos, sin datos personales", async () => {
-  const { analytics, sdk } = setup({ getContext: () => ({ environment: "production", email: "a@b.com" }) });
-  await analytics.setConsent({ analytics: true, replay: false });
-  const [op] = sdk.instances;
-  analytics.track("click_download", {
-    cta_id: "download-header-mobile", cta_position: "header-mobile", destination: "google_play",
-    landing_path: "/", phone: "5512345678", utm_source: "google",
-  });
-  analytics.track("evento_no_permitido", { cta_id: "x" });
-  const clicks = op.sent.filter((request) => request.payload.name === "click_download");
-  assert.equal(clicks.length, 1);
-  const properties = clicks[0].payload.properties;
-  assert.equal(properties.cta_id, "download-header-mobile");
-  assert.equal(properties.utm_source, "google");
-  assert.equal(properties.environment, "production");
-  assert.equal(properties.email, undefined);
-  assert.equal(properties.phone, undefined);
-  assert.equal(properties.__referrer, "", "no se manda la URL de referencia completa");
-  assert.equal(op.sent.some((request) => request.payload.name === "evento_no_permitido"), false);
+test("grabación: aceptarla o revocarla en una página grabable recarga la página", async () => {
+  const { analytics, sdk, browser } = setup({ replayReady: true });
+  await analytics.setConsent({ analytics: false, replay: false });
+  await analytics.setConsent({ analytics: true, replay: true });
+  assert.equal(browser.location.reloads, 1);
+  assert.equal(sdk.instances[0].queue.length, 0);
+});
+
+test("grabación: cambiarla fuera de una página grabable no recarga", async () => {
+  const { analytics, browser } = setup({ replayReady: true, browser: fakeBrowser({ pathname: "/blog/oro-vs-cetes" }) });
+  await analytics.setConsent({ analytics: false, replay: false });
+  await analytics.setConsent({ analytics: true, replay: true });
+  assert.equal(browser.location.reloads, 0);
 });
 
 test("entorno: no se activa fuera de https, fuera de los dominios de Aura, sin Client ID o fuera de producción", async () => {
@@ -184,7 +182,7 @@ test("funnel de /cochinitos: toques, explosión y salida a la webapp con sus cam
   assert.equal(byName("cochinito_tap").tap_count, 1);
   assert.equal(byName("cochinito_tap").invite_type, "launch");
   assert.equal(byName("cochinito_break").invite_type, "referral");
-  assert.equal(byName("cochinito_break").ref, undefined, "el código de invitación no se manda");
+  assert.equal(byName("cochinito_break").ref, "T4DWH58N", "el código de invitación se manda");
   assert.equal(byName("click_open_web").cta_id, "cochinito-explosion");
 });
 
