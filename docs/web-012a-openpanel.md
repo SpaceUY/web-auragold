@@ -39,6 +39,21 @@ No tuvimos el zip `openpanel-integration-source.zip`. El código sale del Anexo 
 - **Grabación de sesiones:** encendida (`replayReady=true`) desde WEB-012C, solo
   para quien acepta grabación en el banner. Ver abajo.
 
+### Conteo anónimo de visitas
+
+- **Qué es:** un evento `page_count` por cada carga de página, para todos los
+  visitantes, con o sin consentimiento. Lo manda `src/lib/openpanel/visit-count.js`.
+- **Por qué:** GA4 y el SDK de OpenPanel cuentan solo a quien acepta analítica. Con
+  Meta acepta 1 de cada 500 visitas, así que el tráfico real no se veía.
+- **Qué envía:** la ruta pública, los UTM validados (nunca el `gclid`), el tipo de
+  origen y, sin UTM, solo el dominio de referencia. `__referrer` va vacío.
+- **Qué no hace:** no carga el SDK, no usa cookies ni `localStorage`, no manda
+  `profileId`. OpenPanel calcula en su servidor un hash diario de IP y navegador.
+- **Dónde se activa:** igual que el SDK: build de producción, https y hosts de Aura.
+- **Lectura:** el tráfico total es la cuenta de `page_count`. No sumar `screen_view`,
+  que es el mismo visitante cuando acepta analítica.
+- **Política de privacidad:** la sección 8 explica el conteo.
+
 ### WEB-012B: preparación del replay
 
 - **Visitas con campaña:** antes se excluía cualquier visita con query, y por eso
