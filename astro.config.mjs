@@ -44,6 +44,7 @@ function sitemapMeta(url) {
   if (path.startsWith('/autores/')) return { priority: 0.5, changefreq: 'monthly' };
   if (path === '/cochinitos') return { priority: 0.6, changefreq: 'weekly' };
   if (path === '/cochinitos/bases') return { priority: 0.3, changefreq: 'monthly' };
+  if (path === '/reto') return { priority: 0.6, changefreq: 'weekly' };
   if (path === '/terminos-y-condiciones' || path === '/politicas-de-privacidad')
     return { priority: 0.3, changefreq: 'yearly' };
   return { priority: 0.5, changefreq: 'monthly' };

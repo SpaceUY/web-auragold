@@ -1,0 +1,186 @@
+---
+// Landing del Reto Aura Gold (Zealy, 2026-12-11 al 2026-12-28). Los anuncios llegan acá
+// y no directo a Zealy: primero se crea la cuenta de Aura Gold y después se entra al Reto.
+// Las UTM de la visita viajan a la web app y a Zealy (src/lib/reto/destination.mjs).
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Header from "../components/layout/Header.astro";
+import Footer from "../components/layout/Footer.astro";
+import FAQ from "../components/ui/FAQ.astro";
+import FAQJsonLD from "../components/seo/FAQJsonLD.astro";
+import RiskWarning from "../components/ui/RiskWarning.astro";
+import { ANDROID_APP_URL, IOS_APP_URL } from "../data/links";
+import { RETO_END_LABEL, retoLinks } from "../lib/reto/destination.mjs";
+
+// Destinos sin JavaScript: sin UTM de la visita.
+const { webApp, zealy } = retoLinks("");
+
+const steps = [
+  {
+    title: "Crea tu cuenta en Aura Gold",
+    text: "En la app o en app.auragold.io. Abrir tu cuenta no tiene costo. Usa el email que vas a usar en Zealy.",
+  },
+  {
+    title: "Entra al Reto en Zealy",
+    text: "Crea tu perfil de Zealy con el mismo email y toca Verificar en la misión «Crea tu cuenta en Aura Gold».",
+  },
+  {
+    title: "Suma puntos",
+    text: "Verifica tu identidad, compra oro desde MX$50 e invita a tus amigos. Cada misión suma puntos.",
+  },
+];
+
+const prizes = [
+  { amount: "USDC 60", text: "para los 3 primeros de la tabla: 30, 18 y 12." },
+  { amount: "4 × USDC 10", text: "entre quienes creen su cuenta en Aura Gold." },
+  { amount: "4 × USDC 10", text: "entre quienes verifiquen su cuenta en Aura Gold." },
+];
+
+const faqs = [
+  {
+    question: "¿Qué es el Reto Aura Gold?",
+    answer: `Es un reto en Zealy, una plataforma de misiones. Completas misiones de Aura Gold, sumas puntos y puedes ganar USDC. Termina el ${RETO_END_LABEL}.`,
+  },
+  {
+    question: "¿Tengo que comprar oro para participar?",
+    answer:
+      "No. Para participar por los premios de quienes crean su cuenta basta con crearla. Comprar oro suma más puntos para la tabla.",
+  },
+  {
+    question: "¿Por qué tengo que usar el mismo email en Aura Gold y en Zealy?",
+    answer:
+      "Así comprobamos que creaste tu cuenta. Si usas emails distintos, la misión no se puede verificar.",
+  },
+  {
+    question: "¿Cómo cobro un premio?",
+    answer:
+      "Necesitas una cuenta de Aura Gold verificada con el mismo email de tu perfil de Zealy. Zealy entrega los USDC al terminar el Reto.",
+  },
+  {
+    question: "¿Qué es USDC?",
+    answer: "Es una moneda digital que sigue el valor del dólar estadounidense.",
+  },
+];
+---
+
+<BaseLayout
+  title="Reto Aura Gold: crea tu cuenta y gana USDC - Aura Gold"
+  description={`Crea tu cuenta en Aura Gold, entra al Reto en Zealy y suma puntos hasta el ${RETO_END_LABEL}. Hasta USDC 140 en premios.`}
+>
+  <FAQJsonLD items={faqs} />
+  <Header />
+
+  <main class="bg-ag-black font-body text-white">
+    <section class="mx-auto max-w-5xl px-6 pb-16 pt-14 text-center lg:px-10" aria-labelledby="reto-title">
+      <img
+        src="/images/cochinito/cerdito.webp"
+        alt=""
+        width="1024"
+        height="1024"
+        class="mx-auto h-40 w-40 sm:h-48 sm:w-48"
+        fetchpriority="high"
+      />
+      <p class="mt-6 text-sm font-medium tracking-wide text-ag-gold">Reto Aura Gold · hasta el {RETO_END_LABEL}</p>
+      <h1 id="reto-title" class="mt-3 font-display text-4xl font-semibold sm:text-5xl">
+        Crea tu cuenta y <span class="text-ag-gold">gana USDC</span>
+      </h1>
+      <p class="mx-auto mt-4 max-w-xl text-white/70">
+        Abre tu cuenta en Aura Gold, entra al Reto en Zealy con el mismo email y suma puntos.
+      </p>
+
+      <div class="mt-8 flex flex-col items-center gap-4">
+        <a
+          id="reto-webapp"
+          href={webApp}
+          data-cta="reto-webapp"
+          data-cta-position="hero"
+          class="inline-flex w-full items-center justify-center rounded-full bg-ag-gold px-6 py-3 font-medium text-ag-dark transition-opacity hover:opacity-90 sm:w-auto"
+        >
+          1. Crea tu cuenta
+        </a>
+        <div class="flex flex-wrap items-center justify-center gap-2.5">
+          <span class="basis-full text-sm text-white/55 sm:basis-auto">o descarga la app:</span>
+          <a
+            href={ANDROID_APP_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            data-cta="reto-android"
+            data-cta-position="hero"
+            class="rounded-full border border-white/20 px-3.5 py-1.5 text-sm font-medium hover:bg-white/10"
+          >
+            Android
+          </a>
+          <a
+            href={IOS_APP_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            data-cta="reto-ios"
+            data-cta-position="hero"
+            class="rounded-full border border-white/20 px-3.5 py-1.5 text-sm font-medium hover:bg-white/10"
+          >
+            iPhone
+          </a>
+        </div>
+        <a
+          id="reto-zealy"
+          href={zealy}
+          target="_blank"
+          rel="noopener noreferrer"
+          data-cta="reto-zealy"
+          data-cta-position="hero"
+          class="inline-flex w-full items-center justify-center rounded-full border border-ag-gold px-6 py-3 font-medium text-ag-gold transition-colors hover:bg-ag-gold/10 sm:w-auto"
+        >
+          2. Entra al Reto en Zealy
+        </a>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-5xl px-6 pb-16 lg:px-10" aria-labelledby="como">
+      <h2 id="como" class="font-display text-3xl font-semibold sm:text-4xl">Cómo participar</h2>
+      <ol class="mt-8 grid gap-4 sm:grid-cols-3">
+        {
+          steps.map((step, i) => (
+            <li class="rounded-2xl border border-white/10 bg-ag-dark p-6">
+              <span class="font-display text-2xl font-semibold text-ag-gold">{i + 1}</span>
+              <h3 class="mt-3 font-display text-lg font-semibold">{step.title}</h3>
+              <p class="mt-2 text-sm text-white/70">{step.text}</p>
+            </li>
+          ))
+        }
+      </ol>
+    </section>
+
+    <section class="mx-auto max-w-5xl px-6 pb-16 lg:px-10" aria-labelledby="premios">
+      <h2 id="premios" class="font-display text-3xl font-semibold sm:text-4xl">Premios</h2>
+      <ul class="mt-8 grid gap-4 sm:grid-cols-3">
+        {
+          prizes.map((prize) => (
+            <li class="rounded-2xl border border-ag-gold/40 bg-ag-gold/5 p-6">
+              <p class="font-display text-2xl font-semibold text-ag-gold">{prize.amount}</p>
+              <p class="mt-2 text-sm text-white/70">{prize.text}</p>
+            </li>
+          ))
+        }
+      </ul>
+      <p class="mt-6 max-w-2xl text-sm text-white/60">
+        Para cobrar cualquier premio necesitas una cuenta de Aura Gold verificada con el mismo email de tu perfil de Zealy.
+        El Reto termina el {RETO_END_LABEL} a las 23:59, hora del centro de México.
+      </p>
+    </section>
+
+    <section class="mx-auto max-w-5xl px-6 pb-20 lg:px-10" aria-labelledby="preguntas">
+      <h2 id="preguntas" class="mb-6 font-display text-3xl font-semibold sm:text-4xl">Preguntas frecuentes</h2>
+      <FAQ items={faqs} />
+      <RiskWarning class="mx-auto mt-10 max-w-2xl text-center" />
+    </section>
+  </main>
+
+  <Footer />
+</BaseLayout>
+
+<script>
+  import { retoLinks } from "../lib/reto/destination.mjs";
+
+  const { webApp, zealy } = retoLinks(location.search);
+  document.getElementById("reto-webapp")?.setAttribute("href", webApp);
+  document.getElementById("reto-zealy")?.setAttribute("href", zealy);
+</script>
