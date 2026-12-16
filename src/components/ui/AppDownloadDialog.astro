@@ -38,15 +38,21 @@ const stores = [
     </button>
 
     <div class="relative">
-      <h2 id="app-download-title" class="text-balance px-6 font-display text-lg font-semibold leading-snug">
+      <!-- <p> y no <h2>: el modal estaba cargado en toda página y era su primer encabezado en el HTML. -->
+      <p id="app-download-title" class="text-balance px-6 font-display text-lg font-semibold leading-snug">
         Descarga Aura en tu celular
-      </h2>
+      </p>
       <p class="mt-1.5 text-[13px] text-white/60">Escanea el código con la cámara de tu celular.</p>
       <div class="mt-5 grid grid-cols-2 gap-3">
         {
           stores.map((store) => (
             <figure class="flex flex-col items-center gap-2">
-              <div class="w-full rounded-2xl bg-white p-2.5" set:html={store.qrSvg} />
+              <div
+                role="img"
+                aria-label={`Código QR para descargar la app Aura Gold para ${store.label}`}
+                class="w-full rounded-2xl bg-white p-2.5"
+                set:html={store.qrSvg}
+              />
               <figcaption class="text-[13px] font-medium text-white/80">{store.label}</figcaption>
             </figure>
           ))

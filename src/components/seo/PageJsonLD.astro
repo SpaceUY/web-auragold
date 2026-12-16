@@ -1,0 +1,49 @@
+---
+// WebPage + BreadcrumbList de una página que no es un post. Referencia por @id
+// a la Organization, el WebSite y la app que define JsonLD.astro en el home,
+// así los motores unen la página con la misma entidad sin duplicar sus datos.
+interface Crumb {
+  name: string;
+  path: string;
+}
+
+interface Props {
+  path: string;
+  name: string;
+  description: string;
+  breadcrumb: Crumb[];
+}
+
+const { path, name, description, breadcrumb } = Astro.props;
+const url = new URL(path, Astro.site).toString();
+
+const json = JSON.stringify({
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": `${url}#webpage`,
+      url,
+      name,
+      description,
+      inLanguage: "es",
+      isPartOf: { "@id": "https://auragold.io/#website" },
+      about: { "@id": "https://auragold.io/#app" },
+      publisher: { "@id": "https://auragold.io/#organization" },
+      breadcrumb: { "@id": `${url}#breadcrumb` },
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": `${url}#breadcrumb`,
+      itemListElement: breadcrumb.map((crumb, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: crumb.name,
+        item: new URL(crumb.path, Astro.site).toString(),
+      })),
+    },
+  ],
+});
+---
+
+<script type="application/ld+json" is:inline set:html={json} />
