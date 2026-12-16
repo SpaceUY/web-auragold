@@ -6,9 +6,11 @@ interface FAQItem {
 
 interface Props {
   items: FAQItem[];
+  // Cada pregunta como H3: así cada respuesta se puede extraer como bloque propio.
+  asHeading?: boolean;
 }
 
-const { items } = Astro.props;
+const { items, asHeading = false } = Astro.props;
 ---
 
 <div class="mx-auto max-w-3xl divide-y divide-white/10">
@@ -16,7 +18,7 @@ const { items } = Astro.props;
     items.map((item, index) => (
       <details class="group py-5" open={index === 0}>
         <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-display text-lg text-white">
-          {item.question}
+          {asHeading ? <h3>{item.question}</h3> : item.question}
           <span class="shrink-0 text-ag-gold transition-transform group-open:rotate-45">+</span>
         </summary>
         <p class="mt-3 font-body text-sm leading-relaxed text-white/60" set:html={item.answer} />

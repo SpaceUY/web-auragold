@@ -1,188 +1,140 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
-import { COMMISSION_LABEL } from "../data/costs";
+import { COMMISSION_LABEL, COMMISSION_PERCENT, REDEMPTION_FEE_LABEL, formatMxn } from "../data/costs";
+import { BANK_DEPOSIT_TIME } from "../data/sale";
+import { CUSTODY } from "../data/custody";
 import Header from "../components/layout/Header.astro";
 import Footer from "../components/layout/Footer.astro";
 import SectionHeading from "../components/ui/SectionHeading.astro";
 import FAQ from "../components/ui/FAQ.astro";
 import FinancialDisclaimer from "../components/ui/FinancialDisclaimer.astro";
+import RiskWarning from "../components/ui/RiskWarning.astro";
 import AppCTAButtons from "../components/ui/AppCTAButtons.astro";
 import FAQJsonLD from "../components/seo/FAQJsonLD.astro";
+import PageJsonLD from "../components/seo/PageJsonLD.astro";
 import AppStartLink from "../components/ui/AppStartLink.astro";
 
+const PAGE_TITLE = "App para invertir en oro en México, en pesos | Aura Gold";
+const PAGE_DESCRIPTION = `Invierte en oro desde tu celular, en pesos y desde fracciones de gramo. Respaldo 1:1 en barras LBMA en Suiza, ${COMMISSION_LABEL} por operación y sin comisión de custodia.`;
+
+// Todos los importes salen de src/data: si la comisión cambia, la página cambia sola.
+const ROUND_TRIP_LABEL = `${COMMISSION_PERCENT * 2}%`;
+const EXAMPLE_AMOUNT_MXN = 5000;
+const exampleAmount = formatMxn(EXAMPLE_AMOUNT_MXN);
+const exampleFee = formatMxn((EXAMPLE_AMOUNT_MXN * COMMISSION_PERCENT) / 100);
+
 const stats = [
-  { value: "Minutos", label: "Para vender tu oro" },
+  { value: COMMISSION_LABEL, label: "Por compra y por venta" },
   { value: "0%", label: "Comisión de custodia" },
-  { value: "LBMA", label: "Estándar de las barras" },
-  { value: "100%", label: "Oro físico real" },
+  { value: "1:1", label: "Respaldo en barras LBMA" },
+  { value: "Minutos", label: "Para vender desde la app" },
 ];
 
-const benefits = [
+const costRows = [
+  { concept: "Compra", cost: COMMISSION_LABEL },
+  { concept: "Venta", cost: COMMISSION_LABEL },
+  { concept: "Custodia, apertura, inactividad o cierre", cost: "Sin costo" },
+  { concept: "Dinero en tu banco tras vender", cost: BANK_DEPOSIT_TIME },
   {
-    title: "5.000 años de historia",
-    description:
-      'El oro ha sido <a href="/blog/que-es-oro-como-material" class="text-ag-gold hover:underline">reserva de valor en todas las civilizaciones</a>.',
-  },
-  {
-    title: "Oro e inflación",
-    description:
-      "Cuando el peso pierde poder adquisitivo, el precio del oro en pesos suele subir, aunque no siempre ni al mismo ritmo.",
-  },
-  {
-    title: "Independiente del sistema bancario",
-    description:
-      "El precio del oro lo fija el mercado internacional, no un banco ni un gobierno.",
-  },
-  {
-    title: "Vende cuando lo necesites",
-    description:
-      "Vendes tu oro desde la app en unos minutos y recibes el dinero en tu cuenta bancaria.",
-  },
-  {
-    title: "Un activo distinto a las criptomonedas",
-    description:
-      "El precio del oro también sube y baja, pero responde a factores distintos que el de las criptomonedas. Puede complementar otras formas de ahorro.",
-  },
-  {
-    title: "Tangible y verificable",
-    description:
-      "El oro existe. No es un número en una pantalla. Es un metal físico, auditable y con precio transparente en mercados globales las 24 horas del día.",
-  },
-];
-
-const comparisonRows = [
-  {
-    option: "Aura Gold – Oro físico",
-    note: "Barras con estándar LBMA",
-    access: "Fácil (fraccionada)",
-    highlight: true,
-  },
-  {
-    option: "Cuenta de ahorro bancaria",
-    note: "BBVA, Banorte, HSBC…",
-    access: "Fácil",
-  },
-  {
-    option: "Criptomonedas (BTC, ETH…)",
-    note: "Intercambios digitales",
-    access: "Media",
-  },
-  {
-    option: "Oro físico tradicional",
-    note: "Joyería, casas de cambio",
-    access: "Barrera alta (mínimo alto)",
-  },
-  {
-    option: "Efectivo en casa",
-    note: "Colchón bancario",
-    access: "Sin fricción",
+    concept: "Canje por lingotes (lo cobra Tether Gold)",
+    cost: `${REDEMPTION_FEE_LABEL}. Solo lingotes completos de 11 a 13 kg, entregados en Suiza`,
   },
 ];
 
 const steps = [
   {
     number: "1",
-    title: "Abre tu cuenta en Aura Gold",
-    description:
-      "Desde la web, sin instalar nada, o desde la app para Android o iPhone. El proceso de registro es guiado y sin documentación compleja. En menos de 5 minutos tienes tu cuenta activa.",
+    title: "Crea tu cuenta",
+    description: "En la app o en la web. Es gratis y tardas menos de 5 minutos.",
     tag: "Gratis · Sin comisión de apertura",
   },
   {
     number: "2",
-    title: "Deposita el importe que quieras",
-    description:
-      "Puedes ingresar dinero con transferencia SPEI directamente desde tu banco y comprar la fracción de oro que quieras. Sin sorpresas.",
+    title: "Deposita pesos por SPEI",
+    description: "Transfiere desde tu banco el importe que quieras invertir.",
     tag: "Depósito por SPEI",
   },
   {
     number: "3",
-    title: "Compra tu fracción de oro",
-    description:
-      "Selecciona el importe en pesos y confirma. Verás exactamente cuántos gramos de oro estás comprando y a qué precio, antes de confirmar. Sin letra pequeña.",
+    title: "Elige cuánto invertir",
+    description: "Indica un monto en pesos y ve los gramos y el precio antes de confirmar.",
     tag: "Precio transparente · Comisión visible",
   },
   {
     number: "4",
-    title: "Tu oro queda en tu bóveda",
-    description:
-      "Tu oro queda custodiado en bóvedas institucionales en Suiza, con informes trimestrales de reservas de Tether Gold. Puedes venderlo cuando quieras, seguir acumulando o canjearlo por lingotes físicos a través de Tether Gold.",
-    tag: "Bóveda en Suiza · Activo segregado",
+    title: "Vende o sigue ahorrando",
+    description: "Vende en minutos cuando lo necesites o sigue sumando poco a poco.",
+    tag: `Venta en la app · Dinero en ${BANK_DEPOSIT_TIME}`,
   },
 ];
 
-const securityCards = [
-  {
-    title: "Oro físico real",
-    description:
-      "Cada token está respaldado por oro que existe físicamente, en barras con estándar Good Delivery de la LBMA, según los informes de reservas de Tether Gold.",
-  },
-  {
-    title: "Bóvedas institucionales",
-    description:
-      "Tu oro se custodia en bóvedas privadas e institucionales con los más altos estándares de seguridad física y legal.",
-  },
-  {
-    title: "Activo segregado",
-    description:
-      "Tu oro está separado del capital de Aura Gold. Si algo nos pasara, tu oro sigue siendo tuyo y recuperable.",
-  },
-  {
-    title: "Precio transparente",
-    description:
-      `Ves la comisión del ${COMMISSION_LABEL} y el precio final antes de cada operación. Sin comisiones ocultas.`,
-  },
+const risks = [
+  "El precio del oro puede bajar.",
+  `Comprar y vender cuesta alrededor de un ${ROUND_TRIP_LABEL}.`,
+  "El seguro lo define el custodio y no está previsto que cubra el total del oro.",
+  "El canje físico solo es por lingotes completos, entregados en Suiza.",
 ];
 
 const faqItems = [
   {
-    question: "¿Es realmente oro físico o es algo digital como una cripto?",
-    answer:
-      'Es un token digital respaldado 1:1 por oro físico. Lo digital es cómo se registra y se transfiere; lo físico es lo que le da valor: oro 24k en barras con <a href="/blog/glosario-oro#lbma" class="text-ag-gold hover:underline">estándar LBMA</a> en bóvedas en Suiza. Por eso su precio sigue al del oro y no a la especulación cripto. Y si lo quieres en físico, puedes canjear tus tokens por lingotes completos directamente con Tether Gold.',
-    plainAnswer:
-      "Es un token digital respaldado 1:1 por oro físico. Lo digital es cómo se registra y se transfiere; lo físico es lo que le da valor: oro 24k en barras con estándar LBMA en bóvedas en Suiza. Por eso su precio sigue al del oro y no a la especulación cripto. Y si lo quieres en físico, puedes canjear tus tokens por lingotes completos directamente con Tether Gold.",
+    question: "¿Cuál es la mejor app para invertir en oro en México?",
+    answer: `Depende de lo que busques. Aura Gold es una app pensada para ahorrar en oro respaldado, en pesos y desde fracciones de gramo, con una comisión del ${COMMISSION_LABEL} al comprar y al vender y sin comisión de custodia. Antes de elegir cualquier app, revisa qué compras, cuánto cuesta y dónde está el oro: lo explicamos en <a href="#costos" class="text-ag-gold hover:underline">costos</a> y en <a href="#seguridad" class="text-ag-gold hover:underline">seguridad</a>.`,
   },
   {
-    question: "¿Cuánto dinero necesito para empezar a invertir en oro en México?",
+    question: "¿Puedo comprar oro desde mi celular?",
     answer:
-      "Compras fracciones de oro, así que no necesitas pagar una pieza completa para empezar: puedes comenzar con la cantidad que te resulte cómoda para probar el proceso y aumentar gradualmente según tu confianza y capacidad de ahorro. El monto mínimo vigente se muestra en la app antes de confirmar.",
+      "Sí. Con Aura Gold inviertes en oro respaldado 1:1 por barras guardadas en Suiza; no recibes el metal en casa.",
+  },
+  {
+    question: "¿Qué es una app de oro digital?",
+    answer:
+      'Una app que te permite invertir en oro sin tenerlo en tu poder. Lo importante es si está respaldado por oro real. Lee más en <a href="/blog/oro-fisico-vs-oro-digital" class="text-ag-gold hover:underline">oro físico vs oro digital</a>.',
+  },
+  {
+    question: "¿Puedo ahorrar en oro poco a poco?",
+    answer: "Sí. Puedes comprar fracciones de gramo cuando quieras y crear metas de ahorro en la app.",
+  },
+  {
+    question: "¿Es oro físico o algo digital como una cripto?",
+    answer:
+      "Es un token digital respaldado 1:1 por oro fino en barras LBMA. Su precio sigue al del oro, no al de las criptomonedas.",
+  },
+  {
+    question: "¿Cuánto dinero necesito para empezar?",
+    answer:
+      "No necesitas una barra completa: puedes invertir desde fracciones de gramo. El mínimo exacto se muestra en la app antes de confirmar.",
   },
   {
     question: "¿Puedo sacar mi dinero cuando quiera?",
-    answer:
-      'Sí. Vendes tu oro desde la app en unos minutos y después recibes el equivalente en pesos en tu cuenta bancaria. También puedes canjear tus tokens por lingotes de oro físico a través de Tether Gold. Si vendes con ganancia, te explicamos los <a href="/blog/fiscalidad-oro-inversion-mexico" class="text-ag-gold hover:underline">impuestos al invertir en oro</a> en México.',
-    plainAnswer:
-      "Sí. Vendes tu oro desde la app en unos minutos y después recibes el equivalente en pesos en tu cuenta bancaria. También puedes canjear tus tokens por lingotes de oro físico a través de Tether Gold. Si vendes con ganancia, te explicamos los impuestos al invertir en oro en México.",
+    answer: `Sí. Vendes en minutos desde la app y el dinero llega a tu banco en ${BANK_DEPOSIT_TIME}, sin penalizaciones. Si vendes con ganancia, te explicamos los <a href="/blog/fiscalidad-oro-inversion-mexico" class="text-ag-gold hover:underline">impuestos al invertir en oro</a> en México.`,
   },
   {
-    question: "¿El oro en Aura Gold tiene comisiones de custodia?",
+    question: "¿Qué pasa con mi oro si Aura Gold cierra?",
     answer:
-      `No hay comisiones de custodia. Aura Gold cobra una comisión del ${COMMISSION_LABEL} en cada compra y en cada venta, que siempre verás antes de confirmar cualquier operación.`,
-  },
-  {
-    question: "¿Qué pasa con mi oro si Aura Gold cierra o quiebra?",
-    answer:
-      "Tu oro es un activo segregado, lo que significa que está separado del balance de Aura Gold. No forma parte de nuestros activos corporativos. En caso de que Aura Gold cerrara, el oro que compraste sigue siendo tuyo y puede transferirse o recuperarse independientemente.",
-  },
-  {
-    question: "¿Invertir en oro tiene sentido si solo tengo poco dinero para ahorrar?",
-    answer:
-      "Especialmente entonces. Si el dinero que ahorras está en pesos, pierde poder adquisitivo con la inflación. Convertirlo en oro, aunque sea en pequeñas fracciones, te permite ahorrar en un activo distinto al peso. Ten en cuenta que el precio del oro también puede bajar. Además, puedes crear metas de ahorro en la app para ver cuánto llevas y que el hábito sea simple.",
+      "El oro es un activo segregado: no forma parte del patrimonio de Aura Gold. Tu token sigue respaldado por las reservas de Tether Gold.",
   },
 ];
 
-// answer admite HTML (links) para el FAQ visual; plainAnswer es el mismo texto sin
-// tags para el schema FAQPage. Si un item no tiene plainAnswer, su answer ya es texto plano.
+// answer admite HTML (links) para el FAQ visual; el schema FAQPage recibe el mismo
+// texto sin tags.
+const stripTags = (html: string) => html.replace(/<[^>]+>/g, "");
 const faqJsonLdItems = faqItems.map((item) => ({
   question: item.question,
-  answer: item.plainAnswer ?? item.answer,
+  answer: stripTags(item.answer),
 }));
 ---
 
-<BaseLayout
-  title="App para invertir en oro en México | Aura Gold"
-  description={`Invierte en oro desde tu celular, en pesos y desde fracciones de gramo, con respaldo 1:1 en barras de oro físico en Suiza. Comisión del ${COMMISSION_LABEL} visible antes de cada operación.`}
->
+<BaseLayout title={PAGE_TITLE} description={PAGE_DESCRIPTION}>
   <FAQJsonLD items={faqJsonLdItems} />
+  <PageJsonLD
+    path="/invertir-en-oro-mexico"
+    name={PAGE_TITLE}
+    description={PAGE_DESCRIPTION}
+    breadcrumb={[
+      { name: "Inicio", path: "/" },
+      { name: "App para invertir en oro en México", path: "/invertir-en-oro-mexico" },
+    ]}
+  />
 
   <Header />
 
@@ -190,14 +142,15 @@ const faqJsonLdItems = faqItems.map((item) => ({
     <!-- Hero -->
     <section class="mx-auto max-w-[1200px] px-6 py-20 text-center lg:px-10">
       <span class="rounded-full border border-white/20 px-4 py-1 font-body text-xs text-white/70">
-        Oro físico real · México
+        Oro respaldado 1:1 · México
       </span>
-      <h1 class="mx-auto mt-6 max-w-3xl font-display text-4xl font-semibold lg:text-6xl">
-        Cómo invertir en <span class="text-ag-gold">oro</span> en México desde tu celular
+      <h1 class="mx-auto mt-6 max-w-3xl text-balance font-display text-4xl font-semibold lg:text-6xl">
+        App para invertir en <span class="text-ag-gold">oro</span> en México desde tu celular
       </h1>
       <p class="mx-auto mt-6 max-w-2xl text-lg text-white/60">
-        La guía completa para comprar oro físico en México. Con Aura Gold compras oro
-        físico fraccionado desde el móvil, con custodia en Suiza y sin comisiones de custodia.
+        Aura Gold es una app para invertir en oro desde tu celular en México, en pesos y desde fracciones de gramo.
+        Cada fracción está respaldada 1:1 por barras de oro LBMA guardadas en Suiza. Pagas un {COMMISSION_LABEL} al
+        comprar y al vender, sin comisión de custodia, y puedes vender en minutos desde la app.
       </p>
       <AppCTAButtons centered class="mt-8" />
 
@@ -213,31 +166,38 @@ const faqJsonLdItems = faqItems.map((item) => ({
       </div>
     </section>
 
-    <!-- Qué significa invertir en oro -->
+    <!-- Qué es Aura Gold -->
     <section class="mx-auto max-w-[1200px] px-6 py-16 lg:px-10">
-      <SectionHeading eyebrow="Guía básica" title="¿Qué significa invertir en Oro?" align="left" />
+      <SectionHeading eyebrow="Qué es" title="¿Qué es Aura Gold y cómo funciona?" align="left" />
       <div class="mt-8 grid gap-10 lg:grid-cols-2">
         <div class="space-y-4 text-white/60">
           <p>
-            Invertir en oro significa convertir una parte de tu dinero en un activo físico, cuyo precio sube y baja
-            según el mercado internacional.
+            Aura Gold es una app de inversión que permite comprar fracciones de oro en pesos mexicanos. Lo que compras
+            son tokens {CUSTODY.token}, emitidos por TG Commodities y respaldados 1:1 por oro físico: 1 XAUT equivale a
+            1 onza troy de oro fino. Aura Gold es la app con la que operas; no emite el token.
           </p>
           <p>
-            El oro no genera intereses ni dividendos: su valor depende del precio de mercado, que puede subir o
-            bajar.
-          </p>
-          <p>
-            Con Aura Gold, cada token que compras está respaldado por oro físico en bóveda. Puedes venderlo
-            cuando quieras o, si lo prefieres, canjearlo por lingotes físicos a través de Tether Gold.
+            El oro no paga intereses ni dividendos: su valor depende del precio del mercado. Si quieres entender por
+            qué se usa como reserva de valor, lee{" "}
+            <a href="/blog/por-que-oro-refugio-valor-guia" class="text-ag-gold hover:underline">
+              por qué el oro es refugio de valor
+            </a>{" "}
+            y{" "}
+            <a href="/blog/por-que-el-oro-protege-la-inflacion" class="text-ag-gold hover:underline">
+              cómo protege de la inflación
+            </a>
+            .
           </p>
         </div>
         <div class="space-y-4">
           <div class="rounded-2xl border border-white/10 bg-white/5 p-6">
-            <p class="font-display text-white">Oro físico fraccionado</p>
-            <p class="mt-2 text-sm text-white/60">Inviertes en una fracción de oro respaldada por barras asignadas y custodiadas en Suiza.</p>
+            <p class="font-display text-white">Oro respaldado y fraccionado</p>
+            <p class="mt-2 text-sm text-white/60">
+              Inviertes en una fracción de oro, respaldada 1:1 por barras LBMA guardadas en Suiza.
+            </p>
             <div class="mt-4 grid grid-cols-3 gap-2 text-xs">
               <span class="rounded-lg bg-white/5 px-2 py-2 text-center text-white/60">Fracciones de gramo</span>
-              <span class="rounded-lg bg-white/5 px-2 py-2 text-center text-white/60">Oro físico</span>
+              <span class="rounded-lg bg-white/5 px-2 py-2 text-center text-white/60">Respaldo 1:1</span>
               <span class="rounded-lg bg-white/5 px-2 py-2 text-center text-white/60">Segregado</span>
             </div>
           </div>
@@ -245,82 +205,61 @@ const faqJsonLdItems = faqItems.map((item) => ({
       </div>
     </section>
 
-    <!-- Benefits -->
-    <section class="mx-auto max-w-[1200px] px-6 py-16 lg:px-10">
+    <!-- Costos -->
+    <section id="costos" class="mx-auto max-w-[1200px] px-6 py-16 lg:px-10">
       <SectionHeading
-        eyebrow="Por qué el oro"
-        title="Por qué invertir en oro y no en otras alternativas"
-        description="Estas son las razones por las que muchas personas en México eligen ahorrar en oro, y lo que conviene saber antes."
+        eyebrow="Costos"
+        title="¿Cuánto cuesta invertir en oro con la app?"
+        description={`Pagas un ${COMMISSION_LABEL} al comprar y un ${COMMISSION_LABEL} al vender, sobre el precio internacional de referencia. No hay comisión de custodia, apertura, inactividad ni cierre.`}
       />
-      <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        {
-          benefits.map((benefit, i) => (
-            <div data-animate data-delay={i * 70} class="rounded-2xl border border-white/10 bg-white/5 p-6">
-              <h3 class="font-display text-lg text-white">{benefit.title}</h3>
-              <p class="mt-2 text-sm text-white/60" set:html={benefit.description} />
-            </div>
-          ))
-        }
+      <div class="mx-auto mt-10 max-w-3xl">
+        <div class="overflow-x-auto rounded-2xl border border-white/10 bg-white/5">
+          <table class="w-full border-collapse text-left text-sm">
+            <caption class="sr-only">Costos de invertir en oro con Aura Gold</caption>
+            <thead>
+              <tr class="border-b border-white/10 text-white/50">
+                <th scope="col" class="px-5 py-4 font-normal">Concepto</th>
+                <th scope="col" class="px-5 py-4 font-normal">Costo</th>
+              </tr>
+            </thead>
+            <tbody>
+              {
+                costRows.map((row) => (
+                  <tr class="border-b border-white/10 last:border-b-0">
+                    <th scope="row" class="px-5 py-4 align-top font-normal text-white">{row.concept}</th>
+                    <td class="px-5 py-4 text-white/70">{row.cost}</td>
+                  </tr>
+                ))
+              }
+            </tbody>
+          </table>
+        </div>
+        <p class="mt-6 text-white/60">
+          <strong class="font-medium text-white">Ejemplo:</strong> si inviertes {exampleAmount} MXN, pagas {exampleFee}{" "}
+          de comisión al comprar. Con un {ROUND_TRIP_LABEL} de ida y vuelta, la app está pensada para mantener tu
+          inversión meses o años.
+        </p>
+        <RiskWarning class="mt-4" />
       </div>
     </section>
 
-    <!-- Comparison -->
+    <!-- Cómo empezar -->
     <section class="mx-auto max-w-[1200px] px-6 py-16 lg:px-10">
-      <SectionHeading
-        eyebrow="Comparativa"
-        title="Invertir en oro vs otras opciones de ahorro en México"
-        description="Antes de decidir dónde poner tu dinero, compara. Oro físico frente a bancos, criptomonedas y efectivo."
-      />
-      <div class="mt-10 overflow-x-auto">
-        <table class="w-full border-collapse text-left text-sm">
-          <thead>
-            <tr class="border-b border-white/10 text-white/50">
-              <th class="py-4 pr-4 font-normal">Alternativa</th>
-              <th class="py-4 pr-4 font-normal">Accesibilidad</th>
-            </tr>
-          </thead>
-          <tbody>
-            {
-              comparisonRows.map((row) => (
-                <tr class={`border-b border-white/10 ${row.highlight ? "bg-white/5" : ""}`}>
-                  <td class="py-4 pr-4">
-                    <span class={`font-medium ${row.highlight ? "text-ag-gold" : "text-white"}`}>{row.option}</span>
-                    <span class="block text-xs text-white/40">{row.note}</span>
-                  </td>
-                  <td class="py-4 pr-4 text-white/70">{row.access}</td>
-                </tr>
-              ))
-            }
-          </tbody>
-        </table>
-      </div>
-
-      <p class="mt-6 text-sm text-white/50">
-        ¿Quieres verlo con tus propios números?{" "}
-        <a href="/calculadora-inflacion-oro" class="text-ag-gold hover:underline">
-          Calcula cuánto perdiste por inflación en cualquier año
-        </a>
-        . ¿Y los CETES? Te explicamos aparte{" "}
-        <a href="/blog/oro-vs-cetes" class="text-ag-gold hover:underline">cómo se compara el oro con los CETES</a>
-        .
-      </p>
-    </section>
-
-    <!-- Steps -->
-    <section class="mx-auto max-w-[1200px] px-6 py-16 lg:px-10">
-      <SectionHeading
-        eyebrow="Proceso completo"
-        title="Cómo comprar oro en México paso a paso desde la App"
-        description="Invertir en oro ya no requiere ir a una joyería ni tener grandes capitales. En minutos tu dinero ya está convertido en oro físico real."
-      />
+      <SectionHeading eyebrow="Proceso completo" title="¿Cómo empezar a invertir en oro desde el celular?" />
       <div class="mt-12 grid gap-6 lg:grid-cols-2">
         {
           steps.map((step, i) => (
             <div data-animate data-delay={i * 90} class="rounded-2xl border border-white/10 bg-white/5 p-8">
-              <span class="flex h-10 w-10 items-center justify-center rounded-full bg-ag-gold font-display text-lg text-ag-dark">
+              <span
+                aria-hidden="true"
+                class="flex h-10 w-10 items-center justify-center rounded-full bg-ag-gold font-display text-lg text-ag-dark"
+              >
                 {step.number}
               </span>
-              <h3 class="mt-4 font-display text-xl text-white">{step.title}</h3>
+              <h3 class="mt-4 font-display text-xl text-white">
+                <span class="sr-only">{step.number}. </span>
+                {step.title}
+              </h3>
               <p class="mt-2 text-sm text-white/60">{step.description}</p>
               <p class="mt-4 font-mono text-xs uppercase tracking-widest text-ag-gold">{step.tag}</p>
             </div>
@@ -329,31 +268,58 @@ const faqJsonLdItems = faqItems.map((item) => ({
       </div>
     </section>
 
-    <!-- Security -->
-    <section class="mx-auto max-w-[1200px] px-6 py-16 lg:px-10">
+    <!-- Seguridad -->
+    <section id="seguridad" class="mx-auto max-w-[1200px] px-6 py-16 lg:px-10">
       <SectionHeading
         eyebrow="Seguridad y transparencia"
-        title="Cómo funciona la seguridad en Aura Gold"
-        description="Invertir en oro exige pruebas, no solo promesas. Esto es lo que hay detrás de cada compra."
+        title="¿Es seguro invertir en oro con una app?"
+        description="Depende de dónde esté el oro, quién lo custodia y si puedes verificarlo. Esto es lo que respalda tu inversión en Aura Gold y lo que debes tener en cuenta."
       />
-      <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-        {
-          securityCards.map((card, i) => (
-            <div data-animate data-delay={i * 70} class="rounded-2xl border border-white/10 bg-white/5 p-6">
-              <h3 class="font-display text-lg text-white">{card.title}</h3>
-              <p class="mt-2 text-sm text-white/60">{card.description}</p>
-            </div>
-          ))
-        }
+      <div class="mt-12 grid gap-6 lg:grid-cols-3">
+        <div data-animate class="rounded-2xl border border-white/10 bg-white/5 p-6">
+          <h3 class="font-display text-lg text-white">¿Dónde está el oro y quién lo custodia?</h3>
+          <p class="mt-2 text-sm text-white/60">
+            El custodio que contrata Tether Gold, no Aura Gold, guarda el oro en bóvedas en Suiza, en barras {CUSTODY.metalStandard}.
+            Es un activo segregado: no forma parte del patrimonio de Aura Gold.
+          </p>
+        </div>
+        <div data-animate data-delay="70" class="rounded-2xl border border-white/10 bg-white/5 p-6">
+          <h3 class="font-display text-lg text-white">¿Cómo puedo verificar el respaldo?</h3>
+          <p class="mt-2 text-sm text-white/60">
+            Tether Gold publica informes trimestrales de reservas revisados por {CUSTODY.auditor} ({CUSTODY.assuranceStandard}),
+            y el respaldo se puede consultar con Chainlink Proof of Reserve.{" "}
+            <a href="/transparencia" class="text-ag-gold hover:underline">Ver transparencia</a>
+          </p>
+        </div>
+        <div data-animate data-delay="140" class="rounded-2xl border border-white/10 bg-white/5 p-6">
+          <h3 class="font-display text-lg text-white">¿Qué riesgos tiene?</h3>
+          <ul class="mt-2 list-disc space-y-1.5 pl-5 text-sm text-white/60">
+            {risks.map((risk) => <li>{risk}</li>)}
+          </ul>
+        </div>
       </div>
       <p class="mx-auto mt-8 max-w-2xl text-center text-sm text-white/50">
-        <strong class="text-white">¿Qué pasa si Aura Gold cierra?</strong> Al ser un activo segregado, tu oro
-        permanece bajo tu titularidad y puede transferirse o recuperarse. Puedes
-        comprobar{" "}
-        <a href="/transparencia" class="text-ag-gold hover:underline">la custodia en Suiza, los informes de reservas y el spread</a>{" "}
-        en la página de transparencia. Y si quieres el panorama completo, te explicamos los{" "}
-        <a href="/blog/es-seguro-invertir-en-oro" class="text-ag-gold hover:underline">riesgos reales de invertir en oro</a>{" "}
+        Si quieres el panorama completo, te explicamos los{" "}
+        <a href="/blog/es-seguro-invertir-en-oro" class="text-ag-gold hover:underline">
+          riesgos reales de invertir en oro
+        </a>{" "}
         y cómo evitarlos.
+      </p>
+    </section>
+
+    <!-- Poco dinero -->
+    <section class="mx-auto max-w-[1200px] px-6 py-16 lg:px-10">
+      <SectionHeading title="¿Tiene sentido invertir en oro si tengo poco dinero?" />
+      <p class="mx-auto mt-6 max-w-3xl text-balance text-center text-white/60">
+        Sí: al comprar fracciones de gramo no necesitas una barra completa, y puedes ahorrar poco a poco. Te explicamos
+        cómo en{" "}
+        <a href="/blog/como-comprar-oro-poco-dinero" class="text-ag-gold hover:underline">
+          cómo comprar oro con poco dinero
+        </a>
+        ; y si dudas entre opciones, compara{" "}
+        <a href="/blog/oro-vs-cetes" class="text-ag-gold hover:underline">oro vs CETES</a>{" "}
+        o calcula cuánto pierden tus pesos con la{" "}
+        <a href="/calculadora-inflacion-oro" class="text-ag-gold hover:underline">calculadora de inflación</a>.
       </p>
     </section>
 
@@ -361,11 +327,11 @@ const faqJsonLdItems = faqItems.map((item) => ({
     <section class="mx-auto max-w-[1200px] px-6 py-16 lg:px-10">
       <SectionHeading
         eyebrow="FAQs"
-        title="Preguntas Frecuentes"
+        title="Preguntas frecuentes sobre apps para invertir en oro"
         description="Sin rodeos y sin jerga financiera. Todo lo que necesitas saber antes de empezar."
       />
       <div class="mt-12">
-        <FAQ items={faqItems} />
+        <FAQ items={faqItems} asHeading />
       </div>
       <FinancialDisclaimer class="mx-auto mt-8 max-w-3xl text-center" />
     </section>
@@ -374,18 +340,17 @@ const faqJsonLdItems = faqItems.map((item) => ({
     <section class="mx-auto max-w-[1200px] px-6 py-16 lg:px-10">
       <div data-animate class="rounded-3xl bg-gradient-to-br from-ag-navy to-ag-dark-2 px-6 py-10 text-center sm:p-10 lg:p-16">
         <h2 class="font-display text-3xl font-semibold text-white lg:text-4xl">
-          Convierte tus pesos en oro hoy, al precio del mercado
+          Empieza a invertir en oro desde tu celular
         </h2>
         <p class="mx-auto mt-4 max-w-2xl text-white/60">
-          Oro físico fraccionado al precio más cercano al spot XAU/MXN, sin comisiones de custodia.
-          Abre tu cuenta desde la app o la web y empieza en minutos.
+          Convierte tus pesos en oro respaldado 1:1, al precio del mercado y con la comisión visible antes de confirmar.
         </p>
         <div class="mt-8 flex flex-col justify-center gap-4 sm:flex-row">
           <AppStartLink
             medium="cta-final-invertir"
             class="inline-flex items-center justify-center rounded-full bg-ag-gold px-6 py-3 font-medium text-ag-dark hover:opacity-90"
           >
-            Abrir mi bóveda
+            Empieza a invertir
           </AppStartLink>
           <a
             href="/#como-funciona"
