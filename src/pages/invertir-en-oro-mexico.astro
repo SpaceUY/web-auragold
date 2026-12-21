@@ -11,6 +11,7 @@ import FinancialDisclaimer from "../components/ui/FinancialDisclaimer.astro";
 import RiskWarning from "../components/ui/RiskWarning.astro";
 import AppCTAButtons from "../components/ui/AppCTAButtons.astro";
 import FAQJsonLD from "../components/seo/FAQJsonLD.astro";
+import { limitFaqForSchema } from "../utils/extractFaq";
 import PageJsonLD from "../components/seo/PageJsonLD.astro";
 import AppStartLink from "../components/ui/AppStartLink.astro";
 
@@ -77,6 +78,21 @@ const risks = [
 
 const faqItems = [
   {
+    question: "¿Cómo invertir en oro en México?",
+    answer:
+      "En México se puede invertir en oro de cuatro formas: monedas o lingotes, oro digital respaldado por barras físicas desde una app, ETFs de oro en la bolsa y acciones de empresas mineras. Lo que cambia es el monto mínimo, el costo de entrar y salir y si la inversión sigue directamente el precio del oro.",
+  },
+  {
+    question: "¿Dónde se puede comprar oro para invertir?",
+    answer:
+      'El oro para invertir se compra en bancos, en distribuidores autorizados y en plataformas digitales. Para montos pequeños y para vender desde el celular, lo más directo es una app con oro respaldado 1:1; para piezas físicas, un distribuidor que entregue certificado. La comparativa por canal está en <a href="/blog/donde-comprar-oro-mexico" class="text-ag-gold hover:underline">dónde comprar oro en México</a>.',
+  },
+  {
+    question: "¿Cuál es el mejor oro para comprar como inversión?",
+    answer:
+      "El mejor oro para invertir es oro de inversión, de alta pureza y fácil de revender: monedas u onzas de 999 milésimas (24 k), lingotes con certificado de pureza u oro respaldado por barras con estándar Good Delivery de la LBMA. La joyería no es una buena inversión, porque pagas la mano de obra y el diseño y al vender nadie te los devuelve.",
+  },
+  {
     question: "¿Cuál es la mejor app para invertir en oro en México?",
     answer: `Depende de lo que busques. Aura Gold es una app pensada para ahorrar en oro respaldado, en pesos y desde fracciones de gramo, con una comisión del ${COMMISSION_LABEL} al comprar y al vender y sin comisión de custodia. Antes de elegir cualquier app, revisa qué compras, cuánto cuesta y dónde está el oro: lo explicamos en <a href="#costos" class="text-ag-gold hover:underline">costos</a> y en <a href="#seguridad" class="text-ag-gold hover:underline">seguridad</a>.`,
   },
@@ -118,10 +134,12 @@ const faqItems = [
 // answer admite HTML (links) para el FAQ visual; el schema FAQPage recibe el mismo
 // texto sin tags.
 const stripTags = (html: string) => html.replace(/<[^>]+>/g, "");
-const faqJsonLdItems = faqItems.map((item) => ({
-  question: item.question,
-  answer: stripTags(item.answer),
-}));
+const faqJsonLdItems = limitFaqForSchema(
+  faqItems.map((item) => ({
+    question: item.question,
+    answer: stripTags(item.answer),
+  })),
+);
 ---
 
 <BaseLayout title={PAGE_TITLE} description={PAGE_DESCRIPTION}>

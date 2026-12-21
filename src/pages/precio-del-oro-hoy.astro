@@ -7,6 +7,9 @@ import FAQ from "../components/ui/FAQ.astro";
 import FinancialDisclaimer from "../components/ui/FinancialDisclaimer.astro";
 import FAQJsonLD from "../components/seo/FAQJsonLD.astro";
 import AppStartLink from "../components/ui/AppStartLink.astro";
+import { limitFaqForSchema } from "../utils/extractFaq";
+import { getGoldGramPrice } from "../lib/gold-price";
+import { COMMISSION_LABEL } from "../data/costs";
 
 // Snapshot inicial (fallback). El feed en vivo se conecta vía la API que se defina.
 const snapshot = {
@@ -76,7 +79,27 @@ const factors = [
   },
 ];
 
+// Precio del gramo en el HTML estático (el widget solo se actualiza con JavaScript). Se consulta al
+// construir el sitio y la respuesta lleva la fecha y la hora de la cotización; si la consulta falla,
+// la respuesta explica cómo se calcula el gramo y manda al widget.
+const gramPrice = await getGoldGramPrice();
+const mexicoCity = { timeZone: "America/Mexico_City" } as const;
+const gramAnswer = gramPrice
+  ? `El ${new Intl.DateTimeFormat("es-MX", { ...mexicoCity, dateStyle: "long" }).format(gramPrice.quotedAt)}, a las ${new Intl.DateTimeFormat("es-MX", { ...mexicoCity, hour: "2-digit", minute: "2-digit", hour12: false }).format(gramPrice.quotedAt)} (hora de la Ciudad de México), un gramo de oro de 24 kilates valía ${new Intl.NumberFormat("es-MX", { style: "currency", currency: "MXN", minimumFractionDigits: 2 }).format(gramPrice.mxnPerGram)} pesos mexicanos al precio internacional de referencia (cotización de Tether Gold, XAUT, que equivale a una onza troy, según CoinGecko). El precio cambia a cada minuto con la cotización de la onza troy y con el tipo de cambio peso-dólar: el widget de esta página muestra el valor actualizado cada vez que la abres. Las joyerías y casas de empeño aplican su propio margen sobre esta cifra.`
+  : "Un gramo de oro de 24 kilates vale el precio de una onza troy en pesos dividido entre 31.1 gramos. El widget de esta página muestra ese valor por gramo, actualizado cada vez que la abres, con la cotización de Tether Gold (XAUT) como referencia al precio internacional. El precio cambia a cada minuto con la cotización de la onza troy y con el tipo de cambio peso-dólar. Las joyerías y casas de empeño aplican su propio margen sobre esta cifra.";
+
 const faqItems = [
+  {
+    question: "¿Cuánto vale un gramo de oro hoy en México?",
+    answer: gramAnswer,
+  },
+  {
+    question: "¿Es buen momento para comprar oro?",
+    answer:
+      'Nadie puede predecir el precio del oro a corto plazo, así que la pregunta útil es para qué lo quieres. Si piensas en tu ahorro a largo plazo, comprar poco a poco y de forma periódica promedia el precio de entrada sin esperar un momento perfecto. Lo que mueve el precio está explicado en <a href="/blog/por-que-sube-baja-precio-oro" class="text-ag-gold hover:underline">por qué sube y baja el precio del oro</a>.',
+    plainAnswer:
+      "Nadie puede predecir el precio del oro a corto plazo, así que la pregunta útil es para qué lo quieres. Si piensas en tu ahorro a largo plazo, comprar poco a poco y de forma periódica promedia el precio de entrada sin esperar un momento perfecto. Lo que mueve el precio está explicado en por qué sube y baja el precio del oro.",
+  },
   {
     question: "¿Cuál es el precio del oro hoy en México en pesos?",
     answer:
@@ -105,18 +128,18 @@ const faqItems = [
   {
     question: "¿Puedo comprar oro al precio del mercado que veo en pantalla?",
     answer:
-      'Con Aura Gold compras a un precio muy cercano al spot. Se aplica un <a href="/blog/glosario-oro#spread" class="text-ag-gold hover:underline">spread</a> transparente -diferencia entre precio de compra y venta- que verás antes de confirmar. No hay comisiones de custodia ni cargos ocultos. El precio exacto se muestra en la app antes de confirmar cualquier operación.',
-    plainAnswer:
-      "Con Aura Gold compras a un precio muy cercano al spot. Se aplica un spread transparente -diferencia entre precio de compra y venta- que verás antes de confirmar. No hay comisiones de custodia ni cargos ocultos. El precio exacto se muestra en la app antes de confirmar cualquier operación.",
+      `Con Aura Gold compras al precio internacional de referencia del oro, con una comisión del ${COMMISSION_LABEL} en cada compra y en cada venta. No hay comisión de custodia, y el precio y la comisión se muestran en la app antes de confirmar cualquier operación.`,
   },
 ];
 
 // answer admite HTML (links) para el FAQ visual; plainAnswer es el mismo texto sin
 // tags para el schema FAQPage. Si un item no tiene plainAnswer, su answer ya es texto plano.
-const faqJsonLdItems = faqItems.map((item) => ({
-  question: item.question,
-  answer: item.plainAnswer ?? item.answer,
-}));
+const faqJsonLdItems = limitFaqForSchema(
+  faqItems.map((item) => ({
+    question: item.question,
+    answer: item.plainAnswer ?? item.answer,
+  })),
+);
 
 const fmt = (n: number) => n.toLocaleString("es-MX");
 ---
@@ -480,7 +503,7 @@ const fmt = (n: number) => n.toLocaleString("es-MX");
         description="Sin rodeos y sin jerga financiera. Todo lo que necesitas saber antes de empezar a invertir en oro."
       />
       <div class="mt-12">
-        <FAQ items={faqItems} />
+        <FAQ items={faqItems} asHeading />
       </div>
       <FinancialDisclaimer class="mx-auto mt-8 max-w-3xl text-center" />
     </section>
@@ -492,7 +515,7 @@ const fmt = (n: number) => n.toLocaleString("es-MX");
           Convierte tus pesos en oro hoy, al precio del mercado
         </h2>
         <p class="mx-auto mt-4 max-w-2xl text-white/60">
-          Oro físico fraccionado al precio más cercano al spot XAU/MXN, sin comisiones de custodia.
+          Inviertes en oro respaldado 1:1 por barras de oro físico, al precio internacional de referencia, con una comisión del {COMMISSION_LABEL} y sin comisiones de custodia.
           Abre tu cuenta desde la app o la web y empieza en minutos.
         </p>
         <div class="mt-8 flex flex-col justify-center gap-4 sm:flex-row">

@@ -4,6 +4,7 @@ seoTitle: "Dónde comprar oro en México: opciones seguras y confiables"
 seoDescription: "Dónde comprar oro en México de forma segura: bancos, Casa de Moneda, distribuidores, joyerías y apps de oro fraccionado. Compara opciones y elige la que te conviene."
 description: "Bancos y la Casa de Moneda, distribuidores, joyerías y apps de oro fraccionado: las opciones reales para comprar oro en México, con sus ventajas y riesgos, y cuál te conviene según lo que buscas."
 pubDate: 2026-09-28
+updatedDate: 2026-12-21
 author: "juan-manuel-sobral"
 heroImage: "/images/blog/donde-comprar-oro-mexico.png"
 heroImageAlt: "Un hombre con gorra y chamarra azul sonríe mientras usa su celular en una banqueta arbolada de la ciudad, con una mochila al hombro."
@@ -12,7 +13,7 @@ category: "Guías"
 
 En México puedes comprar oro en cuatro tipos de lugares: bancos y la Casa de Moneda (monedas como el Centenario y la Onza Libertad), distribuidores y casas de metales (monedas y lingotes), joyerías (poco recomendables para invertir) y plataformas o apps de oro en línea. Cuál te conviene depende de si quieres el metal en la mano o prefieres facilidad y poco dinero de entrada.
 
-Aquí comparamos cada opción con sus ventajas y sus riesgos, para que compres oro sin caer en sobreprecios ni fraudes. Si vas a empezar con una cantidad chica, checa también cómo funciona el [oro fraccionado](/blog/que-es-oro-fraccionado-funcionamiento); y si tu meta es la vía más simple, puedes [comprar oro físico fraccionado](/invertir-en-oro-mexico) directo desde el celular.
+Aquí comparamos cada opción con sus ventajas y sus riesgos, para que compres oro sin caer en sobreprecios ni fraudes. Si vas a empezar con una cantidad chica, checa también cómo funciona el [oro fraccionado](/blog/que-es-oro-fraccionado-funcionamiento); y si tu meta es la vía más simple, puedes [invertir en oro respaldado 1:1 por barras de oro físico](/invertir-en-oro-mexico) directo desde el celular.
 
 ## ¿Dónde se puede comprar oro en México?
 
@@ -32,7 +33,7 @@ Son negocios especializados en compra-venta de oro: monedas, lingotes y onzas de
 - **A favor:** variedad de piezas y tamaños, asesoría en la compra.
 - **A tener en cuenta:** verifica que sean distribuidores con reputación, que entreguen certificado y que el precio sea coherente con el mercado. La reventa depende de encontrar comprador.
 
-#### ¿Dónde comprar lingotes y onzas de oro en México?
+#### Lingotes y onzas de oro: formatos y qué revisar antes de comprar
 
 Los lingotes y las onzas de oro se compran sobre todo en distribuidores y casas de metales; la Onza Libertad también se consigue en bancos. Los formatos más habituales van de la onza troy (31.1 gramos) a lingotes de 50 o 100 gramos.
 
@@ -50,7 +51,7 @@ En una joyería compras oro, sí, pero pensado para joyería, no para inversión
 Aquí conviven cosas muy distintas: ETFs de oro (compras exposición al precio, no metal tuyo), brókers de CFDs (contratos apalancados y especulativos) y apps de oro fraccionado, donde compras oro respaldado por metal real en fracciones, en pesos y desde tu celular. En esta última categoría está Aura Gold: inviertes en oro a través de Tether Gold (XAUT), un token respaldado 1:1 por oro físico de 24 quilates en barras con estándar LBMA, guardadas por custodios en Suiza. Cada token está asignado a barras concretas que se pueden verificar. Lo digital es la forma de registrar tu parte de ese oro; su precio sigue al del oro, no al de las criptomonedas. Inviertes en pesos y desde fracciones de gramo. Si quieres entender bien la diferencia, aquí comparamos el [oro físico y el oro digital](/blog/oro-fisico-vs-oro-digital).
 
 - **A favor:** entras con poco dinero, sin cargar con la custodia y puedes vender desde el celular.
-- **A tener en cuenta:** verifica que el oro esté respaldado 1:1 por metal certificado y que puedas comprobar qué barras lo respaldan (no todo el "oro digital" tiene metal detrás). Ten en cuenta que no recibes el metal en la mano.
+- **A tener en cuenta:** verifica que el oro esté respaldado 1:1 por barras con estándar LBMA y que puedas comprobar qué barras lo respaldan (no todo el "oro digital" tiene metal detrás). Ten en cuenta que no recibes el metal en la mano.
 
 ## ¿Cuál es la forma más segura de comprar oro?
 
@@ -85,9 +86,33 @@ No hay un "mejor lugar" único: depende de tu objetivo.
 
 ## Preguntas frecuentes
 
+### ¿Dónde es más barato comprar oro en México?
+
+El oro más barato en México se compra donde la prima sobre el precio internacional es más baja: distribuidores autorizados y plataformas digitales. Las joyerías son más caras porque el precio incluye mano de obra y diseño. Compara siempre el precio por gramo de oro fino, no el precio por pieza.
+
+### ¿Es mejor comprar oro en México o en Estados Unidos?
+
+Comprar en Estados Unidos solo sale más barato si la diferencia de precio cubre todo lo que cuesta traerlo: los impuestos al ingresarlo, la declaración en aduana y el descuento al revenderlo en México. En montos pequeños la diferencia rara vez compensa. En montos altos, compara el costo total ya puesto en México y revisa el [tratamiento fiscal](/blog/fiscalidad-oro-inversion-mexico) antes de viajar.
+
+### ¿Dónde comprar oro de inversión en México?
+
+El oro de inversión se compra en bancos, en distribuidores autorizados de metales preciosos y en plataformas digitales que dan acceso a oro respaldado por barras físicas. Cambian tres cosas: el monto mínimo, la prima que pagas y lo fácil que es vender después. En Aura inviertes desde fracciones de gramo en oro respaldado 1:1 por barras de oro físico con estándar LBMA, guardadas en Suiza.
+
+### ¿Cuál es el mejor lugar para comprar oro en México?
+
+El mejor lugar depende de cuánto vayas a invertir. Con menos de 5,000 MXN, invertir en oro fraccionado desde una app te ahorra la prima de una pieza completa. Entre 5,000 y 100,000 MXN, encajan las monedas y onzas de bancos y distribuidores. Por encima, los lingotes con certificado de pureza, siempre con un plan de custodia.
+
+### ¿Dónde comprar lingotes y onzas de oro en México?
+
+Los lingotes y las onzas de oro de inversión se venden en bancos, en casas de cambio autorizadas y en distribuidores de metales preciosos que entregan certificado de pureza. La Onza Libertad y el Centenario son las piezas más fáciles de revender en México. Antes de comprar, pide factura y pregunta cuánto te pagarían si la recompran hoy.
+
+### ¿Dónde comprar oro de 24 kilates?
+
+El oro de 24 kilates (99.9% de pureza) está en las monedas y los lingotes de inversión, no en la joyería, que suele ser de 10, 14 o 18 kilates para ganar dureza. Para invertir, busca piezas certificadas de 999 milésimas o productos respaldados por barras con estándar Good Delivery de la LBMA. Las diferencias entre kilatajes están en [oro de 24, 18, 14 y 10 kilates](/blog/kilates-de-oro-diferencias).
+
 ### ¿Dónde puedo comprar oro físico en México?
 
-Puedes comprar oro físico en bancos y a través de la Casa de Moneda de México (monedas como el Centenario y la Onza Libertad), en distribuidores y casas de metales (monedas y lingotes), y en apps de oro fraccionado que venden oro físico certificado en pesos. Las joyerías venden oro, pero de menor pureza y con sobreprecio, no ideal para invertir.
+Puedes comprar oro físico en bancos y a través de la Casa de Moneda de México (monedas como el Centenario y la Onza Libertad), en distribuidores y casas de metales (monedas y lingotes), y en apps de oro fraccionado que dan acceso, en pesos, a oro respaldado 1:1 por barras de oro físico. Las joyerías venden oro, pero de menor pureza y con sobreprecio, no ideal para invertir.
 
 ### ¿Qué monedas de oro se compran para invertir en México?
 
@@ -104,10 +129,6 @@ No es la mejor opción. La joyería suele ser de 14 o 18 quilates (menor pureza 
 ### ¿Cómo evito fraudes al comprar oro?
 
 Verifica la pureza (idealmente .999 o quilataje y contenido de oro garantizados), exige certificado, compra con distribuidores o plataformas con reputación comprobable y compara contra la cotización del oro. Huye de precios muy por debajo del mercado, de la urgencia para cerrar y de vendedores informales sin identidad ni respaldo.
-
-### ¿Es mejor comprar oro en México o en Estados Unidos?
-
-Importa menos dónde compras que lo que pagas en total. El precio del oro es internacional, pero si compras en Estados Unidos pagas en dólares (con el tipo de cambio y las comisiones de tu banco), tienes que revisar las reglas de aduana para entrar a México con metales preciosos y después revenderlo aquí. Para compras pequeñas, comprar en México y en pesos evita esos costos. Si vas a vender con ganancia, revisa la [fiscalidad del oro de inversión en México](/blog/fiscalidad-oro-inversion-mexico).
 
 ## Invierte en oro con respaldo físico con Aura Gold
 

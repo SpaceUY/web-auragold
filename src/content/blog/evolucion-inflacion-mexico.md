@@ -4,7 +4,7 @@ seoTitle: "Inflación en México: cuánto ha perdido tu dinero en datos reales"
 seoDescription: "El peso mexicano ha perdido más del 85% de su valor desde 1994. Datos anuales de inflación en México y qué opciones existen frente a ella."
 description: "¡Cómo ha evolucionado la inflación en México desde 1985? ¿Cuánto poder adquisitivo ha perdido el peso en las últimas décadas?"
 pubDate: 2026-03-10
-updatedDate: 2026-11-13
+updatedDate: 2026-12-21
 author: "juan-manuel-sobral"
 heroImage: "/images/blog/evolucion-inflacion-mexico.png"
 heroImageAlt: "Una vendedora con delantal entrega un billete a una clienta en un puesto de verduras de un mercado mexicano, con jitomates y lechugas en el mostrador."
@@ -67,6 +67,23 @@ Para el ahorrador mexicano común, eso lo convierte en una alternativa que merec
 
 ## Evolución de la inflación período por período
 
+| Año | Inflación anual |
+| --- | --- |
+| 2015 | 2.7% |
+| 2016 | 2.8% |
+| 2017 | 6.0% |
+| 2018 | 4.9% |
+| 2019 | 3.6% |
+| 2020 | 3.4% |
+| 2021 | 5.7% |
+| 2022 | 7.9% |
+| 2023 | 5.5% |
+| 2024 | 4.7% |
+| **Acumulada 2020–2024 (5 años)** | **30.3%** |
+| **Acumulada 2015–2024 (10 años)** | **58.7%** |
+
+*Fuente: Banco Mundial, Indicadores del Desarrollo Mundial, código FP.CPI.TOTL.ZG (inflación anual de precios al consumidor; última actualización: feb. 2026), respaldado por el INPC del INEGI. La acumulada compone la inflación de cada año. El 54% del dato clave compara el nivel de precios de 2024 con el de 2015, es decir, nueve años de alzas.*
+
 **¿Cuánto ha sido la inflación en México en los últimos 5 años?**
 
 Entre 2020 y 2024, México atravesó uno de sus ciclos inflacionarios más significativos de las últimas dos décadas. La inflación pasó del 3.4% en 2020 -año marcado por la caída de demanda por la pandemia- hasta el 7.9% en 2022, el punto máximo desde el año 2000. Desde entonces ha retrocedido progresivamente: 5.5% en 2023 y 4.7% en 2024. La inflación acumulada en estos cinco años supera el 30%, según los datos del Banco Mundial.
@@ -89,7 +106,17 @@ Si quieres ver cómo ha evolucionado el valor del oro frente al peso mexicano en
 
 El primer paso, siempre, es el mismo: entender qué está pasando con el dinero que ya tienes.
 
-Compra oro físico real por fracciones de gramo, directo desde tu celular. Sin comisiones de custodia, con venta desde la app en unos minutos (el dinero suele llegar a tu cuenta bancaria en 24 a 48 horas hábiles) y retiro físico opcional.
+Con Aura Gold inviertes en oro respaldado 1:1 por barras de oro físico, por fracciones de gramo y desde tu celular. Sin comisiones de custodia y con venta desde la app en unos minutos (el dinero suele llegar a tu cuenta bancaria en 24 a 48 horas hábiles).
+
+## Preguntas frecuentes sobre la inflación en México
+
+### ¿Cuánta inflación ha acumulado México en los últimos 5 y 10 años?
+
+Según los datos de inflación anual del Banco Mundial, respaldados por el INEGI (que mide la inflación con el INPC), la inflación acumulada en México fue del 30.3% entre 2020 y 2024 (cinco años) y del 58.7% entre 2015 y 2024 (diez años). Las cifras salen de la tabla anual de esta misma página.
+
+### ¿Cuánto pierde de valor el dinero cada año?
+
+El dinero que no rinde pierde cada año tanto poder de compra como sube la inflación. Por ejemplo, con una inflación del 4%, 10,000 pesos guardados sin rendimiento compran dentro de un año lo mismo que unos 9,615 pesos de hoy, y dentro de 10 años lo mismo que unos 6,756. Con tus propias cifras, puedes calcularlo en la [calculadora de inflación y oro](/calculadora-inflacion-oro).
 
 ## Fuentes
 

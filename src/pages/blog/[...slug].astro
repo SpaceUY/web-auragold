@@ -8,7 +8,7 @@ import FAQJsonLD from "../../components/seo/FAQJsonLD.astro";
 import { authors } from "../../data/authors";
 import BlogPromoBanner from "../../components/ui/BlogPromoBanner.astro";
 import YouTubeEmbed from "../../components/ui/YouTubeEmbed.astro";
-import { extractFaqFromMarkdown } from "../../utils/extractFaq";
+import { extractFaqFromMarkdown, limitFaqForSchema } from "../../utils/extractFaq";
 
 export async function getStaticPaths() {
   const posts = await getCollection("blog");
@@ -21,7 +21,7 @@ export async function getStaticPaths() {
 const { post } = Astro.props;
 const { Content, headings } = await render(post);
 const author = authors[post.data.author];
-const faqItems = extractFaqFromMarkdown(post.body ?? "");
+const faqItems = limitFaqForSchema(extractFaqFromMarkdown(post.body ?? ""));
 
 const formatDate = (date: Date) =>
   date.toLocaleDateString("es-MX", { day: "numeric", month: "short", year: "numeric" });
