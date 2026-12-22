@@ -2,7 +2,7 @@
 title: "El oro frente a la inflación: Ejemplos reales y datos de México"
 seoTitle: "Cómo se comporta el oro frente a la inflación en México"
 seoDescription: "El oro no es moneda: no se puede imprimir. Por eso, en plazos largos, su precio ha tendido a subir cuando el peso pierde valor, aunque no siempre. Ejemplos reales y datos del mercado mexicano."
-description: "La inflación en México cerró 2024 en 4.21% y 2025 en 3.69% según el INEGI, mientras el peso mexicano perdió más del 12% de su valor frente al dólar en los últimos tres años."
+description: "La inflación en México cerró 2024 en 4.21% y 2025 en 3.69% según el INEGI. Con ejemplos en pesos, así se comportó el oro frente a esa pérdida de poder adquisitivo."
 pubDate: 2026-02-13
 updatedDate: 2026-12-22
 author: "federico-sendra"
@@ -11,7 +11,7 @@ heroImageAlt: "Un asesor de traje revisa un documento con una calculadora y ling
 category: "Educación"
 ---
 
-La inflación en México cerró 2024 en 4.21% y 2025 en 3.69%, según el [INEGI](https://www.inegi.org.mx/temas/inpc/), mientras el peso mexicano perdió más del 12% de su valor frente al dólar en los últimos tres años. En este contexto económico, cada vez más personas buscan activos refugio que protejan el poder adquisitivo de su dinero sin necesidad de conocimientos financieros avanzados.
+La inflación en México cerró 2024 en 4.21% y 2025 en 3.69%, según el [INEGI](https://www.inegi.org.mx/temas/inpc/). En este contexto económico, cada vez más personas buscan activos refugio que protejan el poder adquisitivo de su dinero sin necesidad de conocimientos financieros avanzados.
 
 El oro lleva más de 5,000 años usándose con ese fin. Pero ¿por qué? ¿Qué tiene el oro que otros activos no tienen? Y más importante: ¿cómo puedes usarlo tú para ahorrar en 2025?
 
@@ -52,19 +52,21 @@ Cuando el Banco de México imprime más pesos para cubrir gastos gubernamentales
 
 ## Oro vs devaluación del peso mexicano: datos históricos
 
-Evolución del tipo de cambio MXN/USD: 2020 $18.50 pesos por dólar, 2025 $20.80 pesos por dólar (proyección), devaluación acumulada 12.4%.
+El tipo de cambio promedio fue de $21.50 pesos por dólar en 2020 y de $19.20 en 2025, según [Banxico](https://www.banxico.org.mx/tipcamb/main.do?page=tip&idioma=sp). En ese periodo el peso no se devaluó: el dólar terminó costando cerca de 11% menos.
 
-Si tenías $100,000 pesos en 2020 y los guardaste en efectivo, hoy esos mismos $100,000 pesos pueden comprar $12,400 pesos menos en productos importados o dolarizados.
+Aun así, si guardaste $100,000 pesos en efectivo al empezar 2020, al cierre de 2025 compraban lo mismo que unos $74,000 de entonces, por la inflación. Un peso fuerte frente al dólar no evita que los precios suban.
 
-En ese mismo período, el oro subió de $1,900 USD/onza a $2,650 USD/onza (39% de incremento). Una persona que convirtió esos $100,000 pesos a oro en 2020, hoy tendría un poder adquisitivo 39% mayor. Es el resultado de ese periodo, no una garantía: el precio del oro sube y baja.
+En ese mismo periodo, el precio promedio anual del oro pasó de $1,770 a $3,442 USD por onza, según el [Banco Mundial](https://www.worldbank.org/en/research/commodity-markets). En pesos subió 73%: $100,000 convertidos a oro al precio promedio de 2020 valían unos $173,000 al precio promedio de 2025, sin contar comisiones. Es el resultado de ese periodo, no una garantía: en 2021, 2022 y 2023 el precio promedio del oro en pesos bajó.
 
 ## Ejemplos reales con oro en México
 
-**Caso 1 - Ahorro para educación universitaria (5 años):** sin oro, $200,000 guardados en 2020 no alcanzan para una colegiatura que subió de $180,000 a $285,000 en 2025 (faltan $85,000). Con oro, esos $200,000 convertidos en 2020 valen $350,000 en 2025 - cubren la colegiatura y sobran $65,000.
+**Caso 1 - Ahorro para educación universitaria (5 años):** sin oro, $200,000 guardados en 2020 no alcanzan para una colegiatura que subió de $180,000 a $285,000 en 2025 (faltan $85,000). Con oro, esos $200,000 convertidos al precio promedio de 2020 valían unos $345,000 al de 2025 - cubren la colegiatura y sobran unos $60,000.
 
-**Caso 2 - Fondo de emergencia (3 años):** sin oro, $80,000 en banco con 3% de interés anual pierden unos $2,700 de poder adquisitivo real frente a una inflación acumulada de 13.1% (INEGI, del cierre de 2022 al cierre de 2025), quedando en unos $77,300. Con oro, esos $80,000 convertidos en 2022 valen aproximadamente $95,000 en 2025 - ganancia de $15,000 extra.
+**Caso 2 - Fondo de emergencia (3 años):** sin oro, $80,000 en banco con 3% de interés anual pierden unos $2,700 de poder adquisitivo real frente a una inflación acumulada de 13.1% (INEGI, del cierre de 2022 al cierre de 2025), quedando en unos $77,300. Con oro, esos $80,000 convertidos al precio promedio de 2022 valían unos $145,000 al de 2025. Un fondo de emergencia se puede necesitar en cualquier momento, y de 2022 a 2023 ese precio bajó 5%.
 
-**Caso 3 - Ahorro mensual pequeño (efecto acumulativo):** ahorrando $2,000 pesos mensuales en alcancía durante 3 años, necesitarías unos $76,300 para comprar lo mismo que compraban esos $72,000 cuando los fuiste guardando (pérdida invisible de unos $4,300, con la inflación del INEGI de 2023 a 2025). Con oro fraccionado digital, esos mismos $2,000 mensuales acumulan un equivalente a $85,000-$90,000 pesos - diferencia de $13,000-$18,000 frente al efectivo.
+**Caso 3 - Ahorro mensual pequeño (efecto acumulativo):** ahorrando $2,000 pesos mensuales en alcancía durante 3 años, necesitarías unos $76,300 para comprar lo mismo que compraban esos $72,000 cuando los fuiste guardando (pérdida invisible de unos $4,300, con la inflación del INEGI de 2023 a 2025). Con oro fraccionado digital, esos mismos $2,000 mensuales de 2023 a 2025 sumaban unas 1.6 onzas, que al precio promedio de 2025 valían unos $107,000 pesos - unos $35,000 más que el efectivo guardado.
+
+Los tres casos usan el precio promedio del oro (Banco Mundial) y el tipo de cambio de Banxico, sin contar comisiones. Son resultados de esos periodos, no una garantía.
 
 ## Oro físico vs oro digital: en qué se diferencian
 
@@ -78,7 +80,7 @@ Ambos tipos de oro siguen el mismo precio porque representan el mismo activo sub
 
 El oro no genera dividendos o intereses, no duplica tu dinero en 6 meses, y no es una apuesta especulativa. Históricamente, en plazos largos, el precio del oro en pesos ha tendido a subir cuando el peso pierde poder adquisitivo, pero no siempre ni al mismo ritmo.
 
-**Ejemplo comparativo (1990-2025):** una persona que guardó $10,000 pesos en efectivo tiene hoy un poder adquisitivo real equivalente a unos $600 pesos de 1990 (pérdida del 94%, con el INPC del INEGI). Otra que convirtió esos $10,000 pesos a 6.8 onzas de oro (a $250 USD/onza) tiene hoy oro que vale $369,000 pesos (a $2,650 USD/onza) - mantiene el mismo poder adquisitivo real que tenía en 1990.
+**Ejemplo comparativo (1990-2025):** una persona que guardó $10,000 pesos en efectivo tiene hoy un poder adquisitivo real equivalente a unos $600 pesos de 1990 (pérdida del 94%, con el INPC del INEGI). Otra que convirtió esos $10,000 pesos a unas 9.3 onzas de oro (al precio promedio de 1990, $384 USD/onza) tenía oro por unos $610,000 pesos al precio promedio de 2025 ($3,442 USD/onza): más de lo que subieron los precios en ese periodo. Pero no fue en línea recta: en 2001 la onza promedió $271 USD, menos que en 1990.
 
 ## Cuánto oro tener frente a la inflación
 
@@ -98,9 +100,9 @@ Puedes comenzar con $50-$100 pesos como primera prueba, $500-$1,000 mensuales co
 
 **Oro vs bienes raíces:** bienes raíces protegen bien pero requieren capital masivo ($500,000+ MXN), baja liquidez y costos de mantenimiento. El oro se compra en fracciones y es más fácil de vender.
 
-**[Oro vs criptomonedas](/blog/oro-vs-criptomonedas):** las criptomonedas tienen volatilidad extrema (±40% mensual) y riesgo tecnológico. El oro tiene volatilidad baja (±5-12% anual) y 5,000 años de historia probada.
+**[Oro vs criptomonedas](/blog/oro-vs-criptomonedas):** las criptomonedas tienen volatilidad extrema (±40% mensual) y riesgo tecnológico. El oro también sube y baja: entre 2020 y 2025, el cambio anual de su precio promedio en pesos fue desde una baja de 5% (2023) hasta un alza de 49% (2025). Tiene 5,000 años de historia probada.
 
-**[Oro vs bonos gubernamentales (CETES)](/blog/oro-vs-cetes):** los CETES rinden 10-11% anual nominal pero están sujetos a devaluación del peso. Combinar 70% bonos + 30% oro ofrece rendimiento y diversificación.
+**[Oro vs bonos gubernamentales (CETES)](/blog/oro-vs-cetes):** los CETES a 28 días pagaron 6.21% anual en la subasta del 17 de diciembre de 2026 (Banxico), pero están sujetos a devaluación del peso. Combinar 70% bonos + 30% oro ofrece rendimiento y diversificación.
 
 **[Oro vs acciones](/blog/oro-vs-acciones):** las acciones tienen potencial de crecimiento alto (15-25% anual) pero riesgo empresarial. El oro no tiene crecimiento agresivo ni riesgo de quiebra. No son competidores, son complementarios.
 
@@ -120,7 +122,7 @@ Mínimo 12-18 meses. El oro se piensa a largo plazo: en plazos cortos su precio 
 
 **¿Puedo perder dinero con oro si baja el precio?**
 
-Sí, el oro fluctúa (±10-15% anual típicamente). Pero a diferencia del efectivo, que pierde poder adquisitivo con la inflación, el oro históricamente ha tendido a compensarla en plazos largos, aunque no en todos los periodos.
+Sí, el precio del oro sube y baja: en pesos, su promedio anual bajó 18% en 2013 y 5% en 2023. Pero a diferencia del efectivo, que pierde poder adquisitivo con la inflación, el oro históricamente ha tendido a compensarla en plazos largos, aunque no en todos los periodos.
 
 **¿Es mejor oro o dólares frente a la inflación en México?**
 

@@ -4,7 +4,7 @@ seoTitle: "Alternativas al efectivo para proteger tus ahorros que igual no conoc
 seoDescription: "El efectivo pierde valor cada año. Compara CETES, oro, cripto y bolsa para proteger tus ahorros en México en 2026."
 description: "Guardar dinero en efectivo bajo el colchón, en una cuenta bancaria sin rendimientos o simplemente \"dejarlo ahí\" es garantizar que pierdas poder adquisitivo cada año."
 pubDate: 2026-02-16
-updatedDate: 2026-11-13
+updatedDate: 2026-12-22
 author: "juan-manuel-sobral"
 heroImage: "/images/blog/alternativas-al-dinero-en-efectivo.png"
 heroImageAlt: "Alcancía de cerámica dorada con forma de cerdito sobre una mesa de comedor, rodeada de monedas mexicanas sueltas."
@@ -24,14 +24,14 @@ El dinero en efectivo (billetes físicos o saldos bancarios sin rendimiento) no 
 **Mecanismos que destruyen el valor del efectivo:**
 
 - Inflación oficial: el INEGI reportó 4.21% anual al cierre de 2024 y 3.69% al cierre de 2025, pero la inflación real percibida en productos básicos suele ser mayor (6-8% en alimentos, gasolina, educación).
-- Devaluación del peso mexicano: el peso pierde valor frente al dólar (12.4% en últimos 5 años), encareciendo productos importados y afectando tu poder adquisitivo global.
+- Tipo de cambio: cuando el peso pierde valor frente al dólar, los productos importados se encarecen. No pasa en todos los periodos: el dólar promedió $21.50 pesos en 2020 y $19.20 en 2025, según [Banxico](https://www.banxico.org.mx/tipcamb/main.do?page=tip&idioma=sp).
 - Emisión monetaria: cuando el gobierno imprime más pesos para cubrir déficit, cada peso existente vale menos (oferta aumenta = valor disminuye).
 
 **Ejemplo numérico concreto:**
 
-Imagina que en enero 2020 guardaste $100,000 pesos en efectivo: poder adquisitivo en 2020 $100,000, inflación acumulada 2020-2025 aproximadamente 23%, poder adquisitivo real en 2025 $77,000 pesos. Pérdida invisible: $23,000 pesos.
+Imagina que en enero 2020 guardaste $100,000 pesos en efectivo: poder adquisitivo en 2020 $100,000, inflación acumulada de 35% al cierre de 2025 (INEGI), poder adquisitivo real a esa fecha $74,000 pesos. Pérdida invisible: unos $26,000 pesos.
 
-No gastaste ese dinero, pero perdiste casi una cuarta parte de su valor simplemente por mantenerlo como efectivo sin protección. Puedes ver [cuánto ha perdido el peso por inflación](/blog/evolucion-inflacion-mexico) desde 1985 con datos oficiales.
+No gastaste ese dinero, pero perdiste cerca de una cuarta parte de su valor simplemente por mantenerlo como efectivo sin protección. Puedes ver [cuánto ha perdido el peso por inflación](/blog/evolucion-inflacion-mexico) desde 1985 con datos oficiales.
 
 ## Alternativa 1: Cuentas de ahorro e inversión bancarias
 
@@ -39,7 +39,7 @@ No gastaste ese dinero, pero perdiste casi una cuarta parte de su valor simpleme
 
 **Pagarés bancarios y plazos fijos:** rendimiento 8%-10% anual (plazos 28-90 días), ganancia neta real +3% a +5% anual. Desventaja: dinero bloqueado, penalización por retiro anticipado.
 
-**CETES (Certificados de la Tesorería):** rendimiento actual 10%-11% anual, respaldados por gobierno mexicano con liquidez semanal. Desventaja: rendimiento en pesos mexicanos (expuesto a devaluación), requiere plataforma especializada (Cetesdirecto).
+**CETES (Certificados de la Tesorería):** rendimiento de 6.21% anual a 28 días (Banxico, subasta del 17 de diciembre de 2026), respaldados por gobierno mexicano con liquidez semanal. Desventaja: rendimiento en pesos mexicanos (expuesto a devaluación), requiere plataforma especializada (Cetesdirecto).
 
 **Veredicto:** los pagarés y CETES son mejores que efectivo puro, pero solo protegen contra inflación interna, no contra devaluación del peso. Adecuados para objetivos de corto plazo (3-12 meses). Si dudas entre ambos, comparamos los [CETES frente al oro](/blog/oro-vs-cetes) según tu horizonte.
 
@@ -49,11 +49,11 @@ El oro ha sido históricamente uno de los activos refugio más usados frente al 
 
 **Oro físico tradicional (lingotes, monedas):** ventaja de posesión directa y control total; desventaja de inversión mínima alta ($8,000+ MXN), riesgo de custodia personal y problemas de liquidez al vender.
 
-**Oro fraccionado digital (apps modernas):** inversión en fracciones de gramo, custodia profesional en bóvedas certificadas, venta desde el celular sin buscar comprador. Rendimiento histórico: +35-40% en últimos 5 años (vs inflación acumulada de 23%).
+**Oro fraccionado digital (apps modernas):** inversión en fracciones de gramo, custodia profesional en bóvedas certificadas, venta desde el celular sin buscar comprador. Resultado histórico: el precio promedio del oro en pesos subió 73% de 2020 a 2025 (cálculo con datos del [Banco Mundial](https://www.worldbank.org/en/research/commodity-markets) y Banxico), frente a una inflación acumulada de 31% entre los cierres de esos años (INEGI). No garantiza que se repita.
 
 El oro no se "imprime" como los billetes. Es un recurso físico limitado extraído de la tierra, con oferta finita. Cuando los gobiernos imprimen más dinero, el oro mantiene su escasez relativa.
 
-**Comparativa efectivo vs oro (2020-2025):** $100,000 pesos en efectivo → poder adquisitivo de $77,000 (pérdida -23%). $100,000 pesos convertidos a oro → valor aproximado de $138,000 hoy (ganancia +38%). Diferencia neta en ese periodo: $61,000 pesos.
+**Comparativa efectivo vs oro (2020-2025):** $100,000 pesos en efectivo → siguen siendo $100,000, pero compran lo que compraban $74,000 al empezar 2020. $100,000 pesos convertidos a oro al precio promedio de 2020 → unos $173,000 al precio promedio de 2025, que descontando la misma inflación equivalen a unos $128,000 de 2020. No incluye comisiones, y es el resultado de ese periodo: de 2021 a 2023 el precio promedio del oro en pesos bajó.
 
 **Veredicto:** el oro es una alternativa a considerar para diversificar tu ahorro a mediano-largo plazo (1-10 años), sobre todo con oro fraccionado, que elimina barreras de entrada. Su precio sube y baja, así que conviene pensarlo a largo plazo.
 
@@ -105,7 +105,7 @@ El oro no se "imprime" como los billetes. Es un recurso físico limitado extraí
 
 **Inversiones en dólares (bonos del Tesoro USA):** rendimiento 4.5%-5.5% anual, respaldo del gobierno estadounidense; pero requiere plataforma internacional y comisiones de conversión.
 
-Los dólares protegen contra devaluación del peso (-12.4% últimos 5 años) pero NO contra inflación global. Históricamente, en plazos largos, el oro ha tendido a responder a ambos, pero no siempre ni al mismo ritmo. Resultado neto últimos 5 años: oro +38% vs dólar +12% (en pesos mexicanos).
+Los dólares protegen cuando el peso se devalúa, pero NO contra inflación global. Históricamente, en plazos largos, el oro ha tendido a responder a ambos, pero no siempre ni al mismo ritmo. En pesos, del promedio de 2020 al de 2025, el oro subió 73% y el dólar bajó cerca de 11%.
 
 **Veredicto:** los dólares son mejor que pesos sin protección, pero el oro diversifica frente a dos riesgos: la devaluación del peso y la inflación del dólar.
 
@@ -137,7 +137,7 @@ No es "malo", pero es ineficiente para ahorros de mediano-largo plazo. El efecti
 
 **¿Cuál es la alternativa más segura al efectivo?**
 
-Depende de tu definición de "segura". Para capital garantizado: CETES (10% anual). Para diversificar a largo plazo: oro. Para crecimiento: ETFs diversificados (con más volatilidad).
+Depende de tu definición de "segura". Para capital garantizado: CETES (6.21% anual a 28 días en la subasta del 17 de diciembre de 2026). Para diversificar a largo plazo: oro. Para crecimiento: ETFs diversificados (con más volatilidad).
 
 **¿Puedo combinar varias alternativas al efectivo?**
 
