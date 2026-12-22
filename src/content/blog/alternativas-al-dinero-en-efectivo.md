@@ -37,7 +37,7 @@ No gastaste ese dinero, pero perdiste cerca de una cuarta parte de su valor simp
 
 **Cuentas de ahorro básicas:** rendimiento promedio 0.5%-1.5% anual vs inflación de 3.69% anual (INEGI, cierre de 2025) = pérdida neta de alrededor de -2% a -3% de poder adquisitivo anual.
 
-**Pagarés bancarios y plazos fijos:** rendimiento 8%-10% anual (plazos 28-90 días), ganancia neta real +3% a +5% anual. Desventaja: dinero bloqueado, penalización por retiro anticipado.
+**Pagarés bancarios y plazos fijos:** el rendimiento depende del banco y del plazo; compáralo con el de los CETES antes de contratar. Desventaja: dinero bloqueado, penalización por retiro anticipado.
 
 **CETES (Certificados de la Tesorería):** rendimiento de 6.21% anual a 28 días (Banxico, subasta del 17 de diciembre de 2026), respaldados por gobierno mexicano con liquidez semanal. Desventaja: rendimiento en pesos mexicanos (expuesto a devaluación), requiere plataforma especializada (Cetesdirecto).
 

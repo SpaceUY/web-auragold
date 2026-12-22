@@ -4,7 +4,7 @@ seoTitle: "7 errores al invertir en oro (y cómo evitarlos) este 2026"
 seoDescription: "Desde pagar custodia oculta hasta confundir el oro digital con cripto: los 7 errores más frecuentes al comprar oro en México y qué comprobar antes de invertir."
 description: "Los 7 errores más frecuentes al invertir en oro. Sigue nuestra guía para invertir bien."
 pubDate: 2026-04-12
-updatedDate: 2026-11-13
+updatedDate: 2026-12-22
 author: "federico-sendra"
 heroImage: "/images/blog/errores-al-invertir-en-oro.png"
 heroImageAlt: "Una persona con la cabeza apoyada en la mano frente a su laptop, rodeada de papeles desordenados y monitores encendidos en una oficina de noche."
@@ -156,22 +156,22 @@ Con oro fraccionado digital respaldado por barras con estándar LBMA: el emisor 
 
 El oro fluctúa ±10-15% anualmente. Si inviertes todo cuando el oro está en un pico temporal, podrías ver tu inversión caer 10% en las siguientes semanas, generando ansiedad y tentación de vender con pérdida.
 
-**Ejemplo de volatilidad real:**
+**Ejemplo ilustrativo (precios hipotéticos):**
 
 *Escenario A: Compra de golpe en momento alto*
-- Marzo 2024: Compras $100,000 en oro a $2,200 USD/onza
-- Junio 2024: Oro cae a $1,980 USD/onza (-10%)
+- Mes 1: Compras $100,000 en oro a $2,200 USD/onza
+- Mes 4: Oro cae a $1,980 USD/onza (-10%)
 - Tu inversión vale: $90,000 (pérdida temporal de $10,000)
 - Resultado emocional: pánico, tentación de vender
 
 *Escenario B: Compra gradual (Dollar-Cost Averaging)*
-- Marzo 2024: Compras $25,000 a $2,200 USD/onza
-- Abril 2024: Compras $25,000 a $2,150 USD/onza
-- Mayo 2024: Compras $25,000 a $2,080 USD/onza
-- Junio 2024: Compras $25,000 a $1,980 USD/onza
+- Mes 1: Compras $25,000 a $2,200 USD/onza
+- Mes 2: Compras $25,000 a $2,150 USD/onza
+- Mes 3: Compras $25,000 a $2,080 USD/onza
+- Mes 4: Compras $25,000 a $1,980 USD/onza
 - Precio promedio de compra: $2,102 USD/onza
 - Tu inversión vale: $94,200 (pérdida temporal solo de $5,800)
-- Resultado emocional: tranquilidad, compraste "barato" en mayo y junio
+- Resultado emocional: tranquilidad, compraste "barato" en los meses 3 y 4
 
 La diferencia es $4,200 menos de pérdida temporal y mucha más paz mental.
 
