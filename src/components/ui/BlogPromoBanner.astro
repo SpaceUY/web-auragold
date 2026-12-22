@@ -4,7 +4,9 @@
 // El fondo es un degradado con brillo dorado armado en CSS; si más adelante hay
 // una foto o render del diseñador, se pasa por `backgroundImage` y el resto
 // del banner (texto, botón, logo) queda igual.
-import { WEB_APP_URL } from "../../data/links";
+// El destino lo resuelve AppStartLink: en Android va a Play Store, en iPhone al
+// App Store y en escritorio a la web app.
+import AppStartLink from "./AppStartLink.astro";
 
 interface Props {
   backgroundImage?: string;
@@ -13,10 +15,8 @@ interface Props {
 const { backgroundImage } = Astro.props;
 ---
 
-<a
-  href={WEB_APP_URL}
-  data-cta="webapp-blog-banner"
-  data-cta-position="blog-sidebar"
+<AppStartLink
+  medium="blog-sidebar"
   class="group relative isolate flex min-h-[340px] flex-col overflow-hidden rounded-2xl border border-white/10 bg-ag-dark-2 p-6"
 >
   {
@@ -56,4 +56,4 @@ const { backgroundImage } = Astro.props;
       <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"></path>
     </svg>
   </span>
-</a>
+</AppStartLink>
