@@ -1,9 +1,16 @@
 /**
  * Serie histórica real para el simulador de inflación vs. oro (/calculadora-inflacion-oro).
  *
- * Inflación anual de México (CPI, % anual): Banco Mundial (FP.CPI.TOTL.ZG) / INEGI.
- * Cruzada contra las cifras ya citadas en /blog/evolucion-inflacion-mexico
- * (2017≈6%, 2018≈4.9%, 2020≈3.4%, 2022≈7.9%, 2023≈5.5%, 2024≈4.7%): coincide.
+ * Inflación anual de México: INPC general del INEGI, variación de diciembre contra
+ * diciembre del año anterior (la cifra de cierre que publica el INEGI cada enero).
+ * - 2011-2025: boletines de prensa del INEGI de enero de cada año.
+ * - 2009-2010: informes del Banco de México, que publicaba el INPC hasta 2011.
+ * - Las 17 cifras coinciden con las que salen del índice mensual (Banxico, serie SP1).
+ * No mezclar con el promedio anual del Banco Mundial: es otra medida y da otros
+ * números (2022: 7.9% promedio, 7.82% al cierre; 2023: 5.5% y 4.66%).
+ *
+ * Cada enero, al publicarse el cierre: agregar el año a las dos series de abajo y
+ * subir LAST_CLOSED_YEAR.
  *
  * Precio del oro en pesos por onza troy (promedio anual):
  * - 2018-2025: mismos valores ya publicados en /precio-del-oro-hoy (no se duplican
@@ -19,23 +26,23 @@
 export const LAST_CLOSED_YEAR = 2025;
 
 export const INFLATION_RATE_BY_YEAR: Record<number, number> = {
-  2009: 5.297,
-  2010: 4.157,
-  2011: 3.407,
-  2012: 4.112,
-  2013: 3.806,
-  2014: 4.019,
-  2015: 2.721,
-  2016: 2.822,
-  2017: 6.041,
-  2018: 4.899,
-  2019: 3.636,
-  2020: 3.397,
-  2021: 5.689,
-  2022: 7.896,
-  2023: 5.528,
-  2024: 4.722,
-  2025: 3.81,
+  2009: 3.57,
+  2010: 4.4,
+  2011: 3.82,
+  2012: 3.57,
+  2013: 3.97,
+  2014: 4.08,
+  2015: 2.13,
+  2016: 3.36,
+  2017: 6.77,
+  2018: 4.83,
+  2019: 2.83,
+  2020: 3.15,
+  2021: 7.36,
+  2022: 7.82,
+  2023: 4.66,
+  2024: 4.21,
+  2025: 3.69,
 };
 
 export const GOLD_PRICE_MXN_PER_OZ_BY_YEAR: Record<number, number> = {
