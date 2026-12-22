@@ -4,6 +4,7 @@ seoTitle: "Fondo de emergencia: cuánto ahorrar y dónde guardarlo"
 seoDescription: "Cuánto dinero necesitas en tu fondo de emergencia, dónde guardarlo en México (cuentas IPAB, CETES, BONDDIA) y qué hacer con tu ahorro cuando ya lo tengas."
 description: "Cuánto dinero necesitas en tu fondo de emergencia, dónde guardarlo en México (cuentas IPAB, CETES, BONDDIA) y qué hacer con tu ahorro cuando ya lo tengas."
 pubDate: 2026-11-03
+updatedDate: 2026-12-21
 author: "juan-manuel-sobral"
 heroImage: "/images/blog/fondo-de-emergencia-mexico.png"
 heroImageAlt: "Frasco de vidrio con tapa dorada lleno a la mitad de monedas de cobre, sobre una mesa de madera frente a un fondo azul."
@@ -97,7 +98,7 @@ No, y conviene decirlo claro. **El precio del oro sube y baja, y puede pasar tem
 
 ### ¿Cómo empezar con oro una vez que tienes tu colchón?
 
-Con montos pequeños y constantes, igual que armaste el fondo. En la [app de Aura Gold compras oro físico de 24 kilates en pesos desde tu celular](/), en fracciones de gramo:
+Con montos pequeños y constantes, igual que armaste el fondo. En la [app de Aura Gold inviertes en oro respaldado 1:1 por barras de oro físico](/), en pesos, desde tu celular y en fracciones de gramo:
 
 - **Oro con estándar LBMA:** tu saldo está respaldado por Tether Gold (XAUT), en barras con estándar Good Delivery de la LBMA, en bóvedas en Suiza.
 - **Sin juntar para una moneda completa:** compras la cantidad que decidas cada quincena.
@@ -108,13 +109,25 @@ Todo el detalle sobre dónde está el oro y quién lo custodia está en la [pág
 
 ## Preguntas frecuentes sobre el fondo de emergencia
 
-### ¿Cuánto debo tener en mi fondo de emergencia?
+### ¿Qué es un fondo de emergencia y cuánto dinero debería tener?
 
-Entre tres y seis meses de tus gastos básicos; seis o más si tu ingreso es variable o eres el único sostén de tu casa.
+Un fondo de emergencia es un ahorro reservado solo para imprevistos (perder el empleo, una enfermedad, una reparación urgente) que puedes usar el mismo día. Lo habitual es recomendar entre 3 y 6 meses de gastos fijos. Si tus ingresos son variables o trabajas por tu cuenta, acércate a los 6 meses.
 
-### ¿Dónde es mejor guardar el fondo de emergencia?
+### ¿Qué banco digital es más seguro para el fondo de emergencia?
 
-En una cuenta bancaria con rendimiento protegida por el IPAB y, para una parte, en BONDDIA o CETES de corto plazo.
+El más seguro es uno regulado por la CNBV y protegido por el IPAB, que garantiza hasta 400,000 UDIS por persona y por banco. Las Sofipos tienen una protección menor, de hasta 25,000 UDIS por persona. Antes de abrir la cuenta, comprueba qué tipo de entidad es.
+
+### ¿Dónde guardar el fondo de emergencia para que genere intereses?
+
+Guárdalo en una cuenta de disponibilidad inmediata con rendimiento o en instrumentos de muy corto plazo, como los CETES a 28 días. El objetivo no es ganar mucho, sino no perder frente a la inflación sin renunciar a tener el dinero cuando lo necesites.
+
+### ¿Cómo separar el fondo de emergencia de las inversiones?
+
+Ten el fondo de emergencia en una cuenta distinta de la de gastos y de la de inversión, y no lo toques salvo para imprevistos. Solo lo que supere esos 3 a 6 meses de gastos va a inversiones de largo plazo, como el oro. El oro no sirve como fondo de emergencia: [su precio varía](/precio-del-oro-hoy) y comprar y vender cuesta en torno a un 2%.
+
+### ¿En qué se diferencia un fondo de emergencia de una cuenta de ahorro?
+
+La cuenta de ahorro es el producto donde guardas el dinero, y el fondo de emergencia es el uso que le das a una parte de ese dinero. Puede estar en una cuenta de ahorro, pero con una regla fija: solo se usa para imprevistos y se repone después de usarlo.
 
 ### ¿El fondo de emergencia debe generar intereses?
 

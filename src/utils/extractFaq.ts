@@ -3,6 +3,14 @@ export interface FaqItem {
   answer: string;
 }
 
+// Máximo de preguntas que entran al schema FAQPage de cada URL. En la página se ven todas;
+// al schema van las primeras, así que las de más demanda (las de Search Console) van primero.
+export const FAQ_SCHEMA_MAX = 6;
+
+export function limitFaqForSchema<T>(items: T[]): T[] {
+  return items.slice(0, FAQ_SCHEMA_MAX);
+}
+
 // El blog usa dos convenciones para "Preguntas frecuentes": posts más viejos
 // ponen cada pregunta como H3 seguida de un párrafo; posts más nuevos usan
 // "**¿Pregunta?** Respuesta." inline. Parseamos ambas desde el markdown crudo
@@ -48,6 +56,9 @@ function stripMarkdown(text: string): string {
     .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
     .replace(/\*\*(.+?)\*\*/g, "$1")
     .replace(/`([^`]+)`/g, "$1")
+    // La página muestra comillas tipográficas (el markdown convierte "x" en “x”): el schema
+    // tiene que decir lo mismo, palabra por palabra.
+    .replace(/"([^"]*)"/g, "“$1”")
     .replace(/\s+/g, " ")
     .trim();
 }

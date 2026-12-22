@@ -4,6 +4,7 @@ seoTitle: "Causas de la inflación: por qué suben los precios · Guía clara"
 seoDescription: "¿Por qué suben los precios en México? Causas y consecuencias de la inflación, explicadas fácil, y qué hacer para que no se coma tu ahorro."
 description: "Exceso de dinero, aumento de costos, un peso más débil y las expectativas de la gente: las causas de la inflación explicadas con ejemplos del día a día, sus efectos en tu bolsillo y cómo proteger tu ahorro."
 pubDate: 2026-09-28
+updatedDate: 2026-12-21
 author: "federico-sendra"
 heroImage: "/images/blog/causas-inflacion.png"
 heroImageAlt: "Una mujer de saco naranja revisa con atención dos tickets de compra en el pasillo de un supermercado, junto a la caja."
@@ -63,6 +64,19 @@ Hay varias [alternativas al efectivo](/blog/alternativas-al-dinero-en-efectivo),
 
 ## Preguntas frecuentes
 
+
+### ¿Por qué suben los precios de los productos?
+
+Los precios suben cuando la gente quiere comprar más de lo que se produce, cuando producir cuesta más (energía, materias primas, salarios, transporte) o cuando todos esperan subidas y se adelantan. En México influye además el tipo de cambio, porque muchos productos o sus insumos se pagan en dólares.
+
+### ¿Cuáles son las causas de la inflación?
+
+La inflación tiene tres causas principales. La de demanda aparece cuando se quiere comprar más de lo que se produce. La de costos, cuando producir se encarece por la energía, los salarios o los insumos. La de expectativas, cuando empresas y trabajadores suben precios y salarios porque esperan más inflación. A ellas se suman el exceso de dinero y un peso débil, que explicamos arriba.
+
+### ¿Qué factores afectan el precio de los productos del hogar?
+
+Los productos del hogar suben sobre todo por el costo de la energía y el transporte, por las materias primas (alimentos, plásticos, papel), por los salarios y, en lo importado, por el tipo de cambio. Por eso, algunos años la canasta básica sube más que la inflación general.
+
 ### ¿Cuál es la principal causa de la inflación?
 
 No hay una sola, pero la de fondo suele ser el exceso de dinero: cuando se emite más dinero del que crece la economía, cada peso vale menos y los precios suben. A eso se suman el aumento de costos, un peso débil y las expectativas de la gente.
@@ -85,6 +99,8 @@ No hay garantía. Su valor no depende de que un banco central imprima o no diner
 
 ## Ahorra en oro frente a la inflación
 
-Entender las causas de la inflación sirve de poco si tu dinero sigue parado perdiendo valor. La buena noticia es que hoy ahorrar en oro es sencillo y no necesitas ser rico para empezar: con Aura Gold [conviertes tu dinero en oro físico real](/invertir-en-oro-mexico), en pesos, comprando la fracción de gramo que quieras desde tu celular.
+Entender las causas de la inflación sirve de poco si tu dinero sigue parado perdiendo valor. La buena noticia es que hoy ahorrar en oro es sencillo y no necesitas ser rico para empezar: con Aura Gold [inviertes en oro respaldado 1:1 por barras de oro físico](/invertir-en-oro-mexico), en pesos, comprando la fracción de gramo que quieras desde tu celular.
+
+Puedes ver el [precio del oro hoy](/precio-del-oro-hoy) antes de decidir cuánto destinar.
 
 La inflación no descansa. Tu ahorro tampoco debería quedarse quieto perdiendo valor.

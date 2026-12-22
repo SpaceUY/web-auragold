@@ -123,9 +123,9 @@ const faqItems = [
   {
     question: "¿Cuánto ha subido el oro frente a la inflación en México?",
     answer:
-      'Depende del período: desde 2020, la inflación acumulada en México supera el 30% según datos del Banco Mundial e INEGI, mientras que el precio del oro en pesos ha subido considerablemente más, porque combina el alza del metal en dólares con la devaluación del peso frente al dólar. Elige el año que te interesa en la calculadora de arriba, o mira el <a href="/precio-del-oro-hoy" class="text-ag-gold hover:underline">detalle año por año del precio del oro</a>.',
+      'Depende del período: desde 2020, la inflación acumulada en México supera el 30% según datos del INEGI, mientras que el precio del oro en pesos ha subido más. Ese precio depende de dos cosas: cuánto vale el oro en dólares y cuántos pesos cuesta un dólar. También hay años en que baja, como 2021, 2022 y 2023. Elige el año que te interesa en la calculadora de arriba, o mira el <a href="/precio-del-oro-hoy" class="text-ag-gold hover:underline">detalle año por año del precio del oro</a>.',
     plainAnswer:
-      "Depende del período: desde 2020, la inflación acumulada en México supera el 30% según datos del Banco Mundial e INEGI, mientras que el precio del oro en pesos ha subido considerablemente más, porque combina el alza del metal en dólares con la devaluación del peso frente al dólar. Elige el año que te interesa en la calculadora de arriba para ver el detalle.",
+      "Depende del período: desde 2020, la inflación acumulada en México supera el 30% según datos del INEGI, mientras que el precio del oro en pesos ha subido más. Ese precio depende de dos cosas: cuánto vale el oro en dólares y cuántos pesos cuesta un dólar. También hay años en que baja, como 2021, 2022 y 2023. Elige el año que te interesa en la calculadora de arriba para ver el detalle.",
   },
   {
     question: "¿Cuánto vale 1 kg de oro hoy en México?",
@@ -137,9 +137,9 @@ const faqItems = [
   {
     question: "¿Qué fue la hiperinflación en México?",
     answer:
-      'Entre 1985 y 1988, México vivió su peor episodio inflacionario moderno: en 1987 el IPC anual alcanzó 131.8%, destruyendo el poder adquisitivo de millones de familias en meses. Fue el origen de la desconfianza histórica hacia el ahorro en efectivo en el país. Repasamos esta y otras etapas en el <a href="/blog/evolucion-inflacion-mexico" class="text-ag-gold hover:underline">artículo sobre inflación histórica en México</a>.',
+      'Entre 1985 y 1988, México vivió su peor episodio inflacionario moderno: en 1987 la inflación anual cerró en 159.2%, destruyendo el poder adquisitivo de millones de familias en meses. Fue el origen de la desconfianza histórica hacia el ahorro en efectivo en el país. Repasamos esta y otras etapas en el <a href="/blog/evolucion-inflacion-mexico" class="text-ag-gold hover:underline">artículo sobre inflación histórica en México</a>.',
     plainAnswer:
-      "Entre 1985 y 1988, México vivió su peor episodio inflacionario moderno: en 1987 el IPC anual alcanzó 131.8%, destruyendo el poder adquisitivo de millones de familias en meses. Fue el origen de la desconfianza histórica hacia el ahorro en efectivo en el país. Repasamos esta y otras etapas en el artículo sobre inflación histórica en México.",
+      "Entre 1985 y 1988, México vivió su peor episodio inflacionario moderno: en 1987 la inflación anual cerró en 159.2%, destruyendo el poder adquisitivo de millones de familias en meses. Fue el origen de la desconfianza histórica hacia el ahorro en efectivo en el país. Repasamos esta y otras etapas en el artículo sobre inflación histórica en México.",
   },
   {
     question: "¿Hay una app para invertir en oro en México?",
@@ -174,7 +174,7 @@ const faqJsonLdItems = faqItems.map((item) => ({ question: item.question, answer
         </h1>
         <p class="mx-auto mt-6 max-w-2xl text-lg text-white/60">
           Elige el año y el monto. Comparamos qué pasó con un ahorro en pesos sin rendimiento frente a haberlo
-          convertido en oro, con datos reales de inflación (Banco Mundial/INEGI) hasta {LAST_CLOSED_YEAR} y el
+          convertido en oro, con datos reales de inflación (INEGI) hasta {LAST_CLOSED_YEAR} y el
           precio del oro en vivo para hoy.
         </p>
       </div>
@@ -305,9 +305,14 @@ const faqJsonLdItems = faqItems.map((item) => ({ question: item.question, answer
           </p>
 
           <p class="mx-auto mt-8 max-w-xl text-balance text-center text-[11px] leading-snug text-white/50">
-            Cálculo ilustrativo: el efectivo se ajusta por la inflación oficial (Banco Mundial, INEGI) hasta{" "}
+            Cálculo ilustrativo: el efectivo se ajusta por la inflación oficial (INEGI) hasta{" "}
             {LAST_CLOSED_YEAR} y el oro usa su precio en vivo. No es una proyección ni asesoría financiera. Fuentes:{" "}
-            <a href="/blog/evolucion-inflacion-mexico" class="underline decoration-white/40 hover:text-white/80">inflación</a>
+            <a
+              href="https://www.inegi.org.mx/temas/inpc/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="underline decoration-white/40 hover:text-white/80">inflación</a
+            >
             {" · "}
             <a href="/precio-del-oro-hoy" class="underline decoration-white/40 hover:text-white/80">precio del oro</a>.
           </p>

@@ -4,6 +4,7 @@ seoTitle: "Tandas: cómo funcionan, riesgos y alternativas para ahorrar"
 seoDescription: "Cómo funciona una tanda, qué turno conviene, sus riesgos reales según la CONDUSEF y alternativas para ahorrar cada quincena sin depender de otros."
 description: "Cómo funciona una tanda, qué turno conviene, sus riesgos reales según la CONDUSEF y alternativas para ahorrar cada quincena sin depender de otros."
 pubDate: 2026-11-24
+updatedDate: 2026-12-21
 author: "juan-manuel-sobral"
 heroImage: "/images/blog/tandas-como-funcionan-riesgos.png"
 heroImageAlt: "Varias personas sentadas a una mesa de madera ponen monedas, una por una, en una olla de barro."
@@ -99,9 +100,17 @@ Con la [app de Aura Gold](/) puedes comprar oro de 24 kilates cada quincena, con
 - **Costo claro:** 1 % de comisión al comprar y 1 % al vender, que ves antes de confirmar.
 - **Disponible si lo necesitas:** al vender, el depósito suele llegar en 24 a 48 horas hábiles.
 
-A diferencia de la tanda, el precio del oro sube y baja, así que puedes recibir más o menos de lo que aportaste. Por eso conviene para dinero de mediano y largo plazo. Dónde está el oro y quién lo custodia lo explicamos en la [página de transparencia](/transparencia).
+A diferencia de la tanda, el [precio del oro](/precio-del-oro-hoy) sube y baja, así que puedes recibir más o menos de lo que aportaste. Por eso conviene para dinero de mediano y largo plazo. Dónde está el oro y quién lo custodia lo explicamos en la [página de transparencia](/transparencia).
 
 ## Preguntas frecuentes sobre las tandas
+
+### ¿Cómo funciona una tanda de 10 números?
+
+En una tanda de 10 números participan 10 personas que aportan, por ejemplo, 1,000 pesos por turno durante 10 turnos. En cada turno una de ellas cobra 10,000 pesos, y al final todas han aportado 10,000 y han recibido 10,000.
+
+### ¿Qué es una tanda en Estados Unidos?
+
+En Estados Unidos la tanda es el mismo ahorro rotativo que en México, muy extendido en la comunidad latina; en inglés se llama ROSCA (rotating savings and credit association). Funciona igual: aportaciones fijas y un turno de cobro para cada participante, sin que intervenga ningún banco.
 
 ### ¿Las tandas son legales en México?
 

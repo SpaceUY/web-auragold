@@ -50,7 +50,7 @@ El precio del oro varía y puede bajar. Los rendimientos pasados no garantizan r
 ## Por qué oro (contexto México)
 
 - El precio del oro en pesos (XAU/MXN) se mueve por dos vías: el precio del oro en dólares (XAU/USD) y el tipo de cambio del peso frente al dólar.
-- Inflación en México: cerró 2024 en 4.21% y 2025 en 3.69% (INEGI, diciembre a diciembre). El nivel de precios de 2024 es alrededor de un 54% más alto que el de 2015 (Banco Mundial).
+- Inflación en México: cerró 2024 en 4.21% y 2025 en 3.69% (INEGI, diciembre a diciembre). El nivel de precios al cierre de 2024 es alrededor de un 55% más alto que al cierre de 2015 (INEGI).
 - El oro se usa para preservar valor a largo plazo, no como inversión especulativa de corto plazo.
 
 ## Preguntas frecuentes
