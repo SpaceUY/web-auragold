@@ -7,6 +7,12 @@ import FAQ from "../components/ui/FAQ.astro";
 import FinancialDisclaimer from "../components/ui/FinancialDisclaimer.astro";
 import FAQJsonLD from "../components/seo/FAQJsonLD.astro";
 import AppStartLink from "../components/ui/AppStartLink.astro";
+import {
+  GOLD_PRICE_MXN_PER_OZ_BY_YEAR,
+  GOLD_PRICE_USD_PER_OZ_BY_YEAR,
+  LAST_CLOSED_YEAR,
+  goldChangePct,
+} from "../data/gold-inflation-history";
 import { limitFaqForSchema } from "../utils/extractFaq";
 import { getGoldGramPrice } from "../lib/gold-price";
 import { COMMISSION_LABEL } from "../data/costs";
@@ -22,22 +28,31 @@ const snapshot = {
   low24: 70643,
 };
 
-const historyRows = [
-  { year: "2025", mxn: "~$63,400", usd: "~$3,100", change: "+38%" },
-  { year: "2024", mxn: "~$45,900", usd: "~$2,300", change: "+22%" },
-  { year: "2023", mxn: "~$37,600", usd: "~$1,940", change: "+15%" },
-  { year: "2022", mxn: "~$32,700", usd: "~$1,800", change: "−1%" },
-  { year: "2021", mxn: "~$33,000", usd: "~$1,795", change: "−4%" },
-  { year: "2020", mxn: "~$34,400", usd: "~$1,770", change: "+28%" },
-  { year: "2019", mxn: "~$26,800", usd: "~$1,393", change: "+20%" },
-  { year: "2018", mxn: "~$22,300", usd: "~$1,268", change: "+6%" },
-];
+// Histórico: sale de la misma serie que usa la calculadora de inflación.
+const HISTORY_YEARS = 8;
+const fmtPct = (pct: number) => `${pct < 0 ? "−" : "+"}${Math.abs(pct)}%`;
+const fmtMxnPerOz = (year: number) =>
+  `~$${(Math.round(GOLD_PRICE_MXN_PER_OZ_BY_YEAR[year] / 100) * 100).toLocaleString("es-MX")}`;
 
+const historyRows = Array.from({ length: HISTORY_YEARS }, (_, index) => LAST_CLOSED_YEAR - index).map((year) => ({
+  year: String(year),
+  mxn: fmtMxnPerOz(year),
+  usd: `~$${GOLD_PRICE_USD_PER_OZ_BY_YEAR[year].toLocaleString("es-MX")}`,
+  change: fmtPct(goldChangePct(year - 1, year)),
+}));
+
+const TEN_YEARS_BEFORE = LAST_CLOSED_YEAR - 10;
 const performance = [
-  { value: "+38%", label: "Rendimiento 1 año", note: "El precio del oro en pesos en los últimos 12 meses." },
-  { value: "+187%", label: "Rendimiento 5 años", note: "Casi triplicó su valor en pesos en 5 años." },
-  { value: "+340%", label: "Rendimiento 10 años", note: "Incluyendo devaluación acumulada del peso." },
-  { value: "~$18,000 MXN", label: "Precio hace 10 años", note: "por onza troy vs. ~$63,000 actuales." },
+  ...[1, 5, 10].map((years) => ({
+    value: fmtPct(goldChangePct(LAST_CLOSED_YEAR - years, LAST_CLOSED_YEAR)),
+    label: `De ${LAST_CLOSED_YEAR - years} a ${LAST_CLOSED_YEAR}`,
+    note: `Cambio del precio promedio anual del oro en pesos en ${years === 1 ? "un año" : `${years} años`}.`,
+  })),
+  {
+    value: `${fmtMxnPerOz(TEN_YEARS_BEFORE)} MXN`,
+    label: `Precio promedio en ${TEN_YEARS_BEFORE}`,
+    note: `por onza troy, frente a ${fmtMxnPerOz(LAST_CLOSED_YEAR)} en ${LAST_CLOSED_YEAR}.`,
+  },
 ];
 
 const factors = [
@@ -108,7 +123,7 @@ const faqItems = [
   {
     question: "¿Por qué el precio del oro en pesos mexicanos sube más que en dólares?",
     answer:
-      "Porque el precio del oro en MXN combina dos variables: el precio internacional en USD y el tipo de cambio. Cuando el peso se devalúa, el precio del oro en pesos sube aunque el precio global en dólares no cambie. En los últimos 10 años, el peso ha perdido cerca del 50% de su valor frente al dólar, amplificando considerablemente las ganancias del precio del oro en términos de pesos mexicanos.",
+      "Porque el precio del oro en MXN combina dos variables: el precio internacional en USD y el tipo de cambio. Cuando el peso se devalúa, el precio del oro en pesos sube aunque el precio global en dólares no cambie. Entre 2015 y 2025, el dólar pasó de un promedio de 15.88 a 19.20 pesos, según Banxico, y por eso el oro subió más en pesos que en dólares. También puede pasar lo contrario: entre 2020 y 2025 el dólar bajó de 21.50 a 19.20 pesos, y el oro subió menos en pesos que en dólares.",
   },
   {
     question: "¿A qué hora se actualiza el precio del oro hoy?",
@@ -118,7 +133,7 @@ const faqItems = [
   {
     question: "¿El histórico del precio del oro en México siempre muestra subidas?",
     answer:
-      "No siempre, pero la tendencia a largo plazo en pesos mexicanos es claramente ascendente. Hay años con caídas en USD (como 2021 o 2022), pero la devaluación acumulada del peso ha amortiguado esas correcciones en términos de XAU/MXN. La tabla histórica de esta página muestra año por año la evolución real del precio del oro en México.",
+      "No. En plazos largos el precio del oro en pesos ha tendido a subir, pero hay años con bajas: el precio promedio en pesos bajó en 2021, 2022 y 2023, y también en 2013 y 2014. Los resultados pasados no garantizan los futuros. La tabla histórica de esta página muestra año por año la evolución real del precio del oro en México.",
   },
   {
     question: "¿Qué es la cotización XAU/MXN?",
@@ -380,7 +395,7 @@ const fmt = (n: number) => n.toLocaleString("es-MX");
       <SectionHeading
         eyebrow="Histórico XAU/MXN"
         title="Evolución histórica del precio del oro en pesos mexicanos"
-        description="El precio del oro en México combina dos variables: la cotización internacional en dólares y el tipo de cambio MXN/USD. En los últimos años, ambas han jugado a favor del ahorrador que mantiene oro en pesos."
+        description="El precio del oro en México combina dos variables: la cotización internacional en dólares y el tipo de cambio MXN/USD. Las dos pueden subir o bajar, y no siempre se mueven en la misma dirección."
       />
 
       <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
@@ -419,6 +434,22 @@ const fmt = (n: number) => n.toLocaleString("es-MX");
           </tbody>
         </table>
       </div>
+      <p class="mt-4 text-xs text-white/50">
+        Promedios anuales calculados con el precio del oro del{" "}
+        <a
+          href="https://www.worldbank.org/en/research/commodity-markets"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="underline decoration-white/40 hover:text-white/80">Banco Mundial</a
+        >{" "}
+        y el tipo de cambio FIX de{" "}
+        <a
+          href="https://www.banxico.org.mx/tipcamb/main.do?page=tip&idioma=sp"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="underline decoration-white/40 hover:text-white/80">Banxico</a
+        >. Los resultados pasados no garantizan los futuros.
+      </p>
 
       <p class="mt-6 text-sm text-white/50">
         ¿Quieres saber cuánto vale tu oro en pesos hoy?{" "}
@@ -449,17 +480,17 @@ const fmt = (n: number) => n.toLocaleString("es-MX");
             no cambie.
           </p>
           <p>
-            En los últimos 10 años, el peso mexicano ha perdido alrededor del 50% de su valor frente al dólar.
-            Esto amplifica las ganancias del oro en pesos respecto a las que obtuvo un inversor en dólares con el
-            mismo activo.
+            Entre 2015 y 2025, el dólar pasó de un promedio de $15.88 a $19.20 pesos, según Banxico. Por eso, en esos
+            10 años, el oro subió más en pesos que en dólares. Cuando el peso se fortalece pasa lo contrario: entre
+            2020 y 2025 el oro subió menos en pesos que en dólares.
           </p>
         </div>
         <div class="rounded-2xl border border-ag-gold/30 bg-ag-gold/5 p-6">
           <p class="font-mono text-xs uppercase tracking-widest text-ag-gold">Ejemplo</p>
           <p class="mt-2 text-sm text-white/70">
-            Si en 2015 una onza costaba $1.200 USD con el dólar a $15 MXN, el precio era $18.000 MXN. Con la onza
-            hoy a $3.100 USD y el dólar a $20 MXN, el precio es ~$62.000 MXN - un +244% en pesos frente a +158% en
-            dólares.
+            En 2015 la onza promedió $1,161 USD con el dólar a $15.88 MXN: unos $18,400 MXN. En 2025 promedió $3,442
+            USD con el dólar a $19.20 MXN: cerca de $66,000 MXN. Subió 258% en pesos y 196% en dólares. Es el
+            resultado de ese periodo, no una garantía.
           </p>
         </div>
       </div>
