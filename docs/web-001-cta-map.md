@@ -46,7 +46,7 @@ Reglas que cumple:
 | `/calculadora-inflacion-oro` (resultado) | Empieza a invertir en oro | `start-calculadora` | `calculadora` | `click_download` | `click_download` | `click_open_web` |
 | `/calculadora-inflacion-oro` (cierre) | Empieza ahora | `start-calculadora-final` | `calculadora-final` | `click_download` | `click_download` | `click_open_web` |
 | `/calculadora-inflacion-oro` (FAQ) | abre tu cuenta | `webapp-faq-calculadora` | `faq` | `click_open_web` | `click_open_web` | `click_open_web` |
-| Posts del blog (columna lateral) | Empieza ahora | `webapp-blog-banner` | `blog-sidebar` | `click_open_web` | `click_open_web` | `click_open_web` |
+| Posts del blog (columna lateral; en celular, al final del post) | Empieza ahora | `start-blog-sidebar` (antes `webapp-blog-banner`) | `blog-sidebar` | `click_download` | `click_download` | `click_open_web` |
 
 - **Footer:** no tiene botones a Play ni a la web app.
 - **QR del modal (escritorio):** hay uno por tienda. Se escanean con el celular,
