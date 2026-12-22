@@ -2,16 +2,16 @@
 title: "El oro frente a la inflación: Ejemplos reales y datos de México"
 seoTitle: "Cómo se comporta el oro frente a la inflación en México"
 seoDescription: "El oro no es moneda: no se puede imprimir. Por eso, en plazos largos, su precio ha tendido a subir cuando el peso pierde valor, aunque no siempre. Ejemplos reales y datos del mercado mexicano."
-description: "La inflación en México fue de 4.7% anual en 2024 según el Banco Mundial, mientras el peso mexicano perdió más del 12% de su valor frente al dólar en los últimos tres años."
+description: "La inflación en México cerró 2024 en 4.21% y 2025 en 3.69% según el INEGI, mientras el peso mexicano perdió más del 12% de su valor frente al dólar en los últimos tres años."
 pubDate: 2026-02-13
-updatedDate: 2026-11-13
+updatedDate: 2026-12-22
 author: "federico-sendra"
 heroImage: "/images/blog/por-que-el-oro-protege-la-inflacion.png"
 heroImageAlt: "Un asesor de traje revisa un documento con una calculadora y lingotes de oro sobre el escritorio, frente a una pantalla con gráficos de mercado."
 category: "Educación"
 ---
 
-La inflación en México fue de [4.7% anual en 2024](https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG?locations=MX) (Banco Mundial, promedio anual), mientras el peso mexicano perdió más del 12% de su valor frente al dólar en los últimos tres años. En este contexto económico, cada vez más personas buscan activos refugio que protejan el poder adquisitivo de su dinero sin necesidad de conocimientos financieros avanzados.
+La inflación en México cerró 2024 en 4.21% y 2025 en 3.69%, según el [INEGI](https://www.inegi.org.mx/temas/inpc/), mientras el peso mexicano perdió más del 12% de su valor frente al dólar en los últimos tres años. En este contexto económico, cada vez más personas buscan activos refugio que protejan el poder adquisitivo de su dinero sin necesidad de conocimientos financieros avanzados.
 
 El oro lleva más de 5,000 años usándose con ese fin. Pero ¿por qué? ¿Qué tiene el oro que otros activos no tienen? Y más importante: ¿cómo puedes usarlo tú para ahorrar en 2025?
 
@@ -23,7 +23,7 @@ La inflación no es un concepto abstracto de economistas. Es la razón por la qu
 
 **Ejemplo práctico en México:** en 2020 un kilo de tortillas costaba $12-15 pesos; en 2025 el mismo kilo cuesta $20-25 pesos - un incremento de más del 60% en 5 años.
 
-Si guardaste $1,000 pesos bajo el colchón en 2020, hoy esos mismos $1,000 pesos compran un 38% menos de productos. No perdiste dinero físicamente, pero perdiste poder adquisitivo real. Si quieres hacer esta cuenta con tu propio monto y año, usa la [calculadora de inflación contra el oro](/calculadora-inflacion-oro).
+Si guardaste $1,000 pesos bajo el colchón al empezar 2020, al cierre de 2025 esos mismos $1,000 pesos compraban cerca de un 26% menos, según la inflación del INEGI. No perdiste dinero físicamente, pero perdiste poder adquisitivo real. Si quieres hacer esta cuenta con tu propio monto y año, usa la [calculadora de inflación contra el oro](/calculadora-inflacion-oro).
 
 La inflación funciona como un "impuesto invisible" que cobra el gobierno sin que te des cuenta: cada año tu dinero vale menos simplemente por existir en forma de pesos mexicanos.
 
@@ -31,9 +31,9 @@ La inflación funciona como un "impuesto invisible" que cobra el gobierno sin qu
 
 Muchas personas creen que tener dinero "en el banco" es seguro. Y sí, tu dinero está físicamente seguro... pero está perdiendo valor garantizado cada día.
 
-Cuentas de ahorro bancarias en México (2025): rendimiento promedio 2.5%-3.5% anual vs inflación real de 4.5%-5.5% anual = pérdida neta de poder adquisitivo de -1.5% a -2% anual.
+Cuentas de ahorro bancarias en México (2025): rendimiento promedio 2.5%-3.5% anual vs inflación de 3.69% anual (INEGI, cierre de 2025) = pérdida neta de poder adquisitivo de entre -0.2% y -1.2% anual.
 
-Traducido a pesos reales: guardas $50,000 pesos en cuenta de ahorro, el banco te paga $1,500 de intereses al año, pero la inflación te quita $2,500 de poder adquisitivo. Resultado: perdiste $1,000 pesos de valor real a pesar de "ahorrar".
+Traducido a pesos reales: guardas $50,000 pesos en cuenta de ahorro, el banco te paga $1,500 de intereses al año, pero la inflación te quita unos $1,845 de poder adquisitivo. Resultado: perdiste unos $345 pesos de valor real a pesar de "ahorrar".
 
 Los bancos tradicionales no son tu aliado contra la inflación. Son parte del problema.
 
@@ -62,9 +62,9 @@ En ese mismo período, el oro subió de $1,900 USD/onza a $2,650 USD/onza (39% d
 
 **Caso 1 - Ahorro para educación universitaria (5 años):** sin oro, $200,000 guardados en 2020 no alcanzan para una colegiatura que subió de $180,000 a $285,000 en 2025 (faltan $85,000). Con oro, esos $200,000 convertidos en 2020 valen $350,000 en 2025 - cubren la colegiatura y sobran $65,000.
 
-**Caso 2 - Fondo de emergencia (3 años):** sin oro, $80,000 en banco con 3% de interés anual pierden $4,800 de poder adquisitivo real frente a una inflación de 5% anual, quedando en $75,200. Con oro, esos $80,000 convertidos en 2022 valen aproximadamente $95,000 en 2025 - ganancia de $15,000 extra.
+**Caso 2 - Fondo de emergencia (3 años):** sin oro, $80,000 en banco con 3% de interés anual pierden unos $2,700 de poder adquisitivo real frente a una inflación acumulada de 13.1% (INEGI, del cierre de 2022 al cierre de 2025), quedando en unos $77,300. Con oro, esos $80,000 convertidos en 2022 valen aproximadamente $95,000 en 2025 - ganancia de $15,000 extra.
 
-**Caso 3 - Ahorro mensual pequeño (efecto acumulativo):** ahorrando $2,000 pesos mensuales en alcancía durante 3 años, el total nominal de $72,000 tiene un poder adquisitivo real de $61,200 (pérdida invisible de $10,800). Con oro fraccionado digital, esos mismos $2,000 mensuales acumulan un equivalente a $85,000-$90,000 pesos - diferencia de $13,000-$18,000 frente al efectivo.
+**Caso 3 - Ahorro mensual pequeño (efecto acumulativo):** ahorrando $2,000 pesos mensuales en alcancía durante 3 años, necesitarías unos $76,300 para comprar lo mismo que compraban esos $72,000 cuando los fuiste guardando (pérdida invisible de unos $4,300, con la inflación del INEGI de 2023 a 2025). Con oro fraccionado digital, esos mismos $2,000 mensuales acumulan un equivalente a $85,000-$90,000 pesos - diferencia de $13,000-$18,000 frente al efectivo.
 
 ## Oro físico vs oro digital: en qué se diferencian
 
@@ -78,7 +78,7 @@ Ambos tipos de oro siguen el mismo precio porque representan el mismo activo sub
 
 El oro no genera dividendos o intereses, no duplica tu dinero en 6 meses, y no es una apuesta especulativa. Históricamente, en plazos largos, el precio del oro en pesos ha tendido a subir cuando el peso pierde poder adquisitivo, pero no siempre ni al mismo ritmo.
 
-**Ejemplo comparativo (1990-2025):** una persona que guardó $10,000 pesos en efectivo tiene hoy un poder adquisitivo real equivalente a $380 pesos de 1990 (pérdida del 96.2%). Otra que convirtió esos $10,000 pesos a 6.8 onzas de oro (a $250 USD/onza) tiene hoy oro que vale $369,000 pesos (a $2,650 USD/onza) - mantiene el mismo poder adquisitivo real que tenía en 1990.
+**Ejemplo comparativo (1990-2025):** una persona que guardó $10,000 pesos en efectivo tiene hoy un poder adquisitivo real equivalente a unos $600 pesos de 1990 (pérdida del 94%, con el INPC del INEGI). Otra que convirtió esos $10,000 pesos a 6.8 onzas de oro (a $250 USD/onza) tiene hoy oro que vale $369,000 pesos (a $2,650 USD/onza) - mantiene el mismo poder adquisitivo real que tenía en 1990.
 
 ## Cuánto oro tener frente a la inflación
 
